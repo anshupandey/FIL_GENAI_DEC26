@@ -13,7 +13,7 @@ Every notebook in this repo runs in one Python 3.12 virtual environment named `g
 ### 1. Clone the repo
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/anshupandey/FIL_GENAI_DEC26.git
 cd FIL_GENAI_DEC26
 ```
 
