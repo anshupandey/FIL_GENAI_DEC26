@@ -1,0 +1,99 @@
+COMMUNICATIONS WITH THE PUBLIC POLICY
+=====================================
+Document ID         POL-BRK-467       
+Title               Communications with the Public Policy
+Version             4.2               
+Effective date      August 27, 2023   
+Policy owner        Wesley Obrien, Advertising Compliance
+Classification      Internal          
+Next scheduled review  August 2024       
+
+
+1.0 PURPOSE
+-----------
+Halden Ridge Financial Group is committed to conducting its business in
+accordance with applicable law and regulation. This policy describes how the
+Firm meets its obligations in respect of communications with the public,
+including obligations ariisng under FINRA Rule 2210.
+
+
+2.0 SCOPE
+---------
+This policy applies to all associates, officers, contractors and temporary
+staff of Halden Ridge Financial Group, including Brokerage Services, wherever
+located.
+
+
+4.0 POLICY REQUIREMENTS
+-----------------------
+The following requirements apply. Use of the word "must" denotes a mandatory
+requirement.
+
+  1) Retail communications must be approved by a registered principal before
+     first use and retained with the name of the approver and date of
+     approval.
+  2) Communications must be fair and balanced and may not contain any false,
+     exaggerated, unwarranted, promissory or misleading statement.
+  3) Projections or predictions of performance are prohibited in retail
+     communications except as expressly permitted by rule.
+  4) Retail communications concerning registered investment companies that
+     include performance rankings are filed with FINRA within 10 business days
+     of first use.
+  5) Business use of social media is limited to approved platforms through the
+     SocialGuard tool; static content is pre-approved and interactive content
+     is reviewed post-use on a risk basis.
+  6) Testimonials and third-party posts may not be liked, shared or adopted
+     without Advertising Compliance approval.
+  7) Standard turnaround for Advertising Compliance review is 7 business days;
+     expedited review within 2 business days requires managing director
+     sponsorship.
+
+
+5.0 ROLES AND RESPONSIBILITIES
+------------------------------
+  * Business unit management is responsible for implementing procedures that
+    give effect to these requirements and for ensuring associates are trained.
+  * Internal Audit provides independent assurance over the design and
+    operating effectiveness of the related controls.
+  * Supervisors are accountable for day-to-day adherence within their teams
+    and for escalating exceptions promptly.
+
+POL-BRK-467                             Page 1
+
+  * Advertising Compliance owns this policy and is responsible for its
+    maintenance, interpretation and periodic review.
+  * Compliance provides advice, performs monitoring and testing, and reports
+    results to the Risk Committee.
+  * Each associate is responsible for reading, understanding and complying
+    with this policy and for completing assigned training on time.
+
+
+7.0 EXCEPTIONS
+--------------
+No exceptions are permitted to requirements that derive dircetly from law or
+regulation. Other exceptions may be granted by the policy owner for a period
+not exceeding six months.
+
+
+8.0 NON-COMPLIANCE
+------------------
+Non-compliance will be handled under the Firm's Disciplinary Framework.
+Retaliation against anyone who reports a concern in good faith is prohibited.
+
+
+9.0 RELATED DOCUMENTS
+---------------------
+  * SOP-BRK-867 Marketing Material Review and Filing Procedure
+  * STD-BRK-429 Control Standard
+  * POL-ENT-352 Personal Trading and Code of Ethics
+  * POL-ENT-112 Anti-Money Laundering and Customer Identification Program
+  * HR-017 Disciplinary Framework
+  * POL-ENT-212 Policy Governance Standard
+
+
+10.0 REVISION HISTORY
+---------------------
+Version             Date                Author              Summary of change 
+4.2                 08/2023             Wesley Obrien       Alignment to new policy template.
+3.0                 05/2022             Christopher Brown   Incorporated Internal Audit recommendati
+2.0                 02/2021             Wesley Obrien       Annual review; no material changes.

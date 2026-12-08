@@ -1,0 +1,191 @@
+[
+ {
+  "question": "Which controls address obligations arising from 31 CFR 1023.220, and who owns them?",
+  "answer": [
+   "CTL-ENT-8005 (Director, Financial Crimes Compliance)"
+  ],
+  "hops": "Regulation>Obligation>Control>Owner"
+ },
+ {
+  "question": "Which controls address obligations arising from Advisers Act Rule 204-2, and who owns them?",
+  "answer": [
+   "CTL-ENT-4097 (VP, Records Management Office)"
+  ],
+  "hops": "Regulation>Obligation>Control>Owner"
+ },
+ {
+  "question": "Which controls address obligations arising from Advisers Act Rule 204A-1, and who owns them?",
+  "answer": [
+   "CTL-ENT-5666 (VP, Compliance - Control Room)"
+  ],
+  "hops": "Regulation>Obligation>Control>Owner"
+ },
+ {
+  "question": "Which controls address obligations arising from Advisers Act Section 206, and who owns them?",
+  "answer": [
+   "CTL-WA-2143 (Manager, Wealth Advisory Operations)"
+  ],
+  "hops": "Regulation>Obligation>Control>Owner"
+ },
+ {
+  "question": "Which controls address obligations arising from Bank Secrecy Act, and who owns them?",
+  "answer": [
+   "CTL-ENT-2287 (Director, Financial Crimes Compliance)"
+  ],
+  "hops": "Regulation>Obligation>Control>Owner"
+ },
+ {
+  "question": "Which controls address obligations arising from ERISA Section 404(a), and who owns them?",
+  "answer": [
+   "CTL-WPR-5664 (Manager, Workplace Retirement Compliance)"
+  ],
+  "hops": "Regulation>Obligation>Control>Owner"
+ },
+ {
+  "question": "Which controls address obligations arising from ERISA Section 408(b)(1), and who owns them?",
+  "answer": [
+   "CTL-WPR-4362 (Senior Manager, Workplace Retirement Operations)"
+  ],
+  "hops": "Regulation>Obligation>Control>Owner"
+ },
+ {
+  "question": "Which controls address obligations arising from FINRA Rule 11870, and who owns them?",
+  "answer": [
+   "CTL-BRK-2838 (Manager, Brokerage Operations - Transfers)",
+   "CTL-BRK-7681 (VP, Brokerage Operations - Transfers)"
+  ],
+  "hops": "Regulation>Obligation>Control>Owner"
+ },
+ {
+  "question": "Which controls address obligations arising from FINRA Rule 2111, and who owns them?",
+  "answer": [
+   "CTL-WA-3186 (Senior Manager, Wealth Advisory Compliance)"
+  ],
+  "hops": "Regulation>Obligation>Control>Owner"
+ },
+ {
+  "question": "If CaseWorks is unavailable, which controls and which policies are affected?",
+  "answer": [
+   "CTL-BRK-3482 / POL-BRK-414",
+   "CTL-BRK-6576 / POL-BRK-414",
+   "CTL-ENT-1054 / POL-ENT-220",
+   "CTL-ENT-2948 / POL-ENT-224",
+   "CTL-ENT-7837 / POL-ENT-220",
+   "CTL-ENT-8005 / POL-ENT-112"
+  ],
+  "hops": "System>Control>Policy"
+ },
+ {
+  "question": "If Ledgerline is unavailable, which controls and which policies are affected?",
+  "answer": [
+   "CTL-BRK-1153 / POL-BRK-471",
+   "CTL-BRK-2838 / POL-BRK-192",
+   "CTL-BRK-4007 / POL-BRK-196",
+   "CTL-BRK-4989 / POL-BRK-196",
+   "CTL-BRK-5244 / POL-BRK-196",
+   "CTL-BRK-7681 / POL-BRK-192"
+  ],
+  "hops": "System>Control>Policy"
+ },
+ {
+  "question": "If ComplyTrack is unavailable, which controls and which policies are affected?",
+  "answer": [
+   "CTL-ENT-1136 / POL-ENT-352",
+   "CTL-ENT-1307 / POL-ENT-213",
+   "CTL-ENT-1435 / POL-ENT-141",
+   "CTL-ENT-3385 / POL-ENT-352",
+   "CTL-ENT-4097 / POL-ENT-141",
+   "CTL-ENT-4237 / POL-ENT-392",
+   "CTL-ENT-5666 / POL-ENT-352",
+   "CTL-ENT-7037 / POL-ENT-392",
+   "CTL-WPR-5664 / POL-WPR-245"
+  ],
+  "hops": "System>Control>Policy"
+ },
+ {
+  "question": "If AdvisorDesk is unavailable, which controls and which policies are affected?",
+  "answer": [
+   "CTL-WA-3186 / POL-WA-390",
+   "CTL-WA-3790 / POL-WA-115",
+   "CTL-WA-6069 / POL-WA-390",
+   "CTL-WA-7086 / POL-WA-390",
+   "CTL-WPR-2823 / POL-WPR-245"
+  ],
+  "hops": "System>Control>Policy"
+ },
+ {
+  "question": "If MoneyMove is unavailable, which controls and which policies are affected?",
+  "answer": [
+   "CTL-BRK-2079 / POL-BRK-345",
+   "CTL-BRK-6953 / POL-BRK-345",
+   "CTL-BRK-7349 / POL-BRK-345"
+  ],
+  "hops": "System>Control>Policy"
+ },
+ {
+  "question": "Which regulations are linked to at least one control currently rated Ineffective?",
+  "answer": [
+   "31 CFR 1023.220",
+   "Advisers Act Section 206",
+   "FINRA Rule 11870",
+   "FINRA Rule 3110",
+   "FINRA Rule 3270",
+   "FINRA Rule 4530"
+  ],
+  "hops": "Control>Obligation>Regulation"
+ },
+ {
+  "question": "If NIST AI Risk Management Framework changes, which processes are affected and which department owns them?",
+  "answer": [
+   "AI Use Case Intake and Approval (Model Risk Management)"
+  ],
+  "hops": "Regulation>Policy>Process>Owner"
+ },
+ {
+  "question": "If FINRA Rule 2165 changes, which processes are affected and which department owns them?",
+  "answer": [
+   "Temporary Hold Placement and Review (Senior Investor Protection Desk)"
+  ],
+  "hops": "Regulation>Policy>Process>Owner"
+ },
+ {
+  "question": "If SEA Rule 15c3-3 changes, which processes are affected and which department owns them?",
+  "answer": [
+   "Outgoing Wire Processing (Brokerage Operations - Money Movement)"
+  ],
+  "hops": "Regulation>Policy>Process>Owner"
+ },
+ {
+  "question": "If FINRA Rule 3220 changes, which processes are affected and which department owns them?",
+  "answer": [
+   "Gift and Entertainment Logging (Compliance - Conduct Risk)"
+  ],
+  "hops": "Regulation>Policy>Process>Owner"
+ },
+ {
+  "question": "If FINRA Rule 4513 changes, which processes are affected and which department owns them?",
+  "answer": [
+   "Complaint Intake and Resolution (Client Relations and Compliance)"
+  ],
+  "hops": "Regulation>Policy>Process>Owner"
+ },
+ {
+  "question": "Which preventive controls run continuously, and on which systems?",
+  "answer": [
+   "CTL-AM-4186 on NAVPoint",
+   "CTL-BRK-4989 on Ledgerline",
+   "CTL-BRK-6953 on MoneyMove",
+   "CTL-BRK-7349 on MoneyMove",
+   "CTL-BRK-8486 on AdReview",
+   "CTL-ENT-1048 on MailShield DLP",
+   "CTL-ENT-1136 on ComplyTrack",
+   "CTL-ENT-4237 on ComplyTrack",
+   "CTL-ENT-6427 on NetGate",
+   "CTL-WA-3790 on AdvisorDesk",
+   "CTL-WA-6069 on AdvisorDesk",
+   "CTL-WPR-2823 on AdvisorDesk",
+   "CTL-WPR-6325 on PlanCentral"
+  ],
+  "hops": "Control>System"
+ }
+]

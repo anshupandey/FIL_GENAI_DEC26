@@ -1,0 +1,118 @@
+record_id,document_id,file_path,status,doc_type
+D001,POL-ENT-112,Enterprise Compliance/Anti-Money Laundering and Customer Identification Program Policy - FINAL.pdf,Active,Policy
+D002,POL-ENT-141,Enterprise Compliance/POL-ENT-141_books_and_records_retention_policy.docx,Active,Policy
+D003,POL-ENT-224,Enterprise Compliance/Privacy and Safeguarding of Customer Information Policy.pdf,Active,Policy
+D004,POL-ENT-352,Enterprise Compliance/POL-ENT-352 Personal Trading and Code of Ethics Policy v6.3.md,Active,Policy
+D005,POL-ENT-213,Enterprise Compliance/Outside Business Activities and Private Securities Transactions Policy (approved Sep 2025).md,Active,Policy
+D006,POL-ENT-392,Enterprise Compliance/POL-ENT-392_gifts_and_business_entertainment_policy.docx,Active,Policy
+D007,POL-BRK-471,Brokerage Services/Best Execution and Order Routing Policy (approved Aug 2026).docx,Active,Policy
+D008,POL-BRK-208,Brokerage Services/POL-BRK-208_supervision_and_review_of_correspondence.pdf,Active,Policy
+D009,POL-BRK-192,Brokerage Services/POL-BRK-192_customer_account_transfers_policy.docx,Active,Policy
+D010,POL-BRK-196,Brokerage Services/Margin Lending Policy - FINAL.docx,Active,Policy
+D011,POL-BRK-414,Brokerage Services/POL-BRK-414 Protection of Senior and Vulnerable Investors Policy v4.3.docx,Active,Policy
+D012,POL-BRK-345,Brokerage Services/Disbursements Wires and Third-Party Payments Policy.docx,Active,Policy
+D013,POL-BRK-467,Brokerage Services/POL-BRK-467 Communications with the Public Policy v5.2.docx,Active,Policy
+D014,POL-WA-390,Wealth Advisory/Best Interest Recommendations and Client Profiling Policy (approved May 2026).md,Active,Policy
+D015,POL-WA-115,Wealth Advisory/Advisory Fee Billing and Corrections Policy.pdf,Active,Policy
+D016,POL-WPR-277,Workplace Retirement/Hardship Distributions and Participant Loans Policy (approved Oct 2026).docx,Active,Policy
+D017,POL-WPR-245,Workplace Retirement/Rollover Recommendations and Distribution Processing Policy - FINAL.docx,Active,Policy
+D018,POL-AM-327,Asset Management/POL-AM-327 Fund Valuation and NAV Error Correction Policy v3.2.docx,Active,Policy
+D019,POL-ENT-220,Enterprise Compliance/POL-ENT-220 Customer Complaint Handling and Regulatory Reporting Policy v6.1.pdf,Active,Policy
+D020,POL-ENT-419,Enterprise Compliance/POL-ENT-419_artificial_intelligence_and_model_use_go.pdf,Active,Policy
+D021,POL-ENT-141,Enterprise Compliance/_Archive/Copy of Books and Records Retention Policy.pdf,Superseded,Policy
+D022,POL-ENT-419,Enterprise Compliance/_Archive/Artificial Intelligence and Model Use Governance Policy v6.4 SUPERSEDED.pdf,Superseded,Policy
+D023,POL-BRK-196,Brokerage Services/_Archive/POL-BRK-196 Margin Lending Policy v3.4.txt,Superseded,Policy
+D024,POL-ENT-352,Enterprise Compliance/_Archive/POL-ENT-352 Personal Trading and Code of Ethics Policy v5.1.pdf,Superseded,Policy
+D025,POL-BRK-471,Brokerage Services/_Archive/Copy of Best Execution and Order Routing Policy.txt,Superseded,Policy
+D026,POL-BRK-208,Brokerage Services/_Archive/supervision_and_review_of_correspondence_policy_2023_OLD.pdf,Superseded,Policy
+D027,POL-BRK-467,Brokerage Services/_Archive/Copy of Communications with the Public Policy.txt,Superseded,Policy
+D028,POL-BRK-345,Brokerage Services/_Archive/disbursements_wires_and_third-party_payments_policy_2023_OLD.docx,Superseded,Policy
+D029,POL-BRK-192,Brokerage Services/_Archive/customer_account_transfers_policy_2022_OLD.docx,Superseded,Policy
+D030,POL-BRK-414,Brokerage Services/protection_of_senior_and_vulnerable_investors_policy_2023_OLD.docx,Superseded,Policy
+D031,POL-WA-115,Wealth Advisory/_Archive/Advisory Fee Billing and Corrections Policy v5.2 SUPERSEDED.pdf,Superseded,Policy
+D032,POL-WPR-277,Workplace Retirement/POL-WPR-277 Hardship Distributions and Participant Loans Policy v2.0.docx,Superseded,Policy
+D033,POL-ENT-220,Enterprise Compliance/_Archive/Copy of Customer Complaint Handling and Regulatory Reporting Policy.pdf,Superseded,Policy
+D034,SOP-BRK-209,Brokerage Services/Monthly Correspondence Review Procedure (approved Aug 2025).docx,Active,Procedure
+D035,SOP-BRK-867,Brokerage Services/Procedures/SOP-BRK-867 Marketing Material Review and Filing SOP v2.6.md,Active,Procedure
+D036,SOP-BRK-193,Brokerage Services/Procedures/ACATS Transfer Processing SOP (approved Sep 2025).md,Active,Procedure
+D037,SOP-ENT-419,Enterprise Compliance/Procedures/SOP-ENT-419_ai_use_case_intake_and_approval_-_operat.md,Active,Procedure
+D038,SOP-WPR-245,Workplace Retirement/Rollover Recommendation Processing Procedure.md,Active,Procedure
+D039,SOP-ENT-624,Enterprise Compliance/Privacy Incident Response SOP.docx,Active,Procedure
+D040,SOP-ENT-220,Enterprise Compliance/Procedures/Complaint Intake and Resolution - Operating Procedure - FINAL.md,Active,Procedure
+D041,SOP-WPR-278,Workplace Retirement/hardship_and_loan_request_processing_-_operating_procedure_2026.html,Active,Procedure
+D042,SOP-AM-727,Asset Management/Procedures/NAV Error Correction - Operating Procedure.md,Active,Procedure
+D043,SOP-BRK-472,Brokerage Services/Procedures/SOP-BRK-472 Quarterly Execution Quality Review - Operating Procedure v1.3.html,Active,Procedure
+D044,SOP-BRK-814,Brokerage Services/Procedures/temporary_hold_placement_and_review_-_operating_procedure_2025.docx,Active,Procedure
+D045,SOP-BRK-346,Brokerage Services/Procedures/outgoing_wire_processing_-_operating_procedure_2026.html,Active,Procedure
+D046,SOP-WA-391,Wealth Advisory/SOP-WA-391 Recommendation Review - Operating Procedure v4.6.docx,Active,Procedure
+D047,SOP-BRK-197,Brokerage Services/Procedures/daily_margin_call_processing_sop_2026.docx,Active,Procedure
+D048,SOP-ENT-752,Enterprise Compliance/Procedures/Personal Trade Pre-Clearance Procedure.docx,Active,Procedure
+D049,SOP-ENT-113,Enterprise Compliance/Procedures/cip_exception_handling_procedure_2025.md,Active,Procedure
+D050,SOP-ENT-792,Enterprise Compliance/SOP-ENT-792 Gift and Entertainment Logging Procedure v4.1.html,Active,Procedure
+D051,STD-BRK-404,Brokerage Services/STD-BRK-404 Best Execution and Order Routing - Control Standard v3.0.pdf,Active,Control Standard
+D052,STD-ENT-175,Enterprise Compliance/STD-ENT-175 Books and Records Retention - Control Standard v3.0.docx,Active,Control Standard
+D053,STD-ENT-382,Enterprise Compliance/Personal Trading and Code of Ethics - Control Standard.docx,Active,Control Standard
+D054,STD-BRK-318,Brokerage Services/protection_of_senior_and_vulnerable_investors_-_control_standard_2025.pdf,Active,Control Standard
+D055,STD-ENT-445,Enterprise Compliance/STD-ENT-445 Anti-Money Laundering and Customer Identification Program - Control Standard v2.0.pdf,Active,Control Standard
+D056,STD-BRK-421,Brokerage Services/Customer Account Transfers - Control Standard.pdf,Active,Control Standard
+D057,STD-WPR-328,Workplace Retirement/STD-WPR-328 Rollover Recommendations and Distribution Processing - Control Standard v2.0.pdf,Active,Control Standard
+D058,STD-BRK-215,Brokerage Services/STD-BRK-215 Supervision and Review of Correspondence - Control Standard v2.0.pdf,Active,Control Standard
+D059,STD-ENT-326,Enterprise Compliance/STD-ENT-326_privacy_and_safeguarding_of_customer_inf.docx,Active,Control Standard
+D060,STD-ENT-407,Enterprise Compliance/Outside Business Activities and Private Securities Transactions - Control Standard - FINAL.pdf,Active,Control Standard
+D061,STD-WPR-418,Workplace Retirement/Hardship Distributions and Participant Loans - Control Standard (approved Oct 2026).docx,Active,Control Standard
+D062,REG-823,Regulatory Affairs/Digests/Regulatory Digest FINRA Rule 3310 - FINAL.html,Active,Regulatory Digest
+D063,REG-427,Regulatory Affairs/Digests/Regulatory Digest FINRA Rule 2165 - FINAL.html,Active,Regulatory Digest
+D064,REG-803,Regulatory Affairs/Digests/Regulatory Digest FINRA Rule 4512.md,Active,Regulatory Digest
+D065,REG-288,Regulatory Affairs/Digests/regulatory_digest_finra_rule_3110_2026.html,Active,Regulatory Digest
+D066,REG-845,Regulatory Affairs/Digests/Regulatory Digest FINRA Rule 5310.html,Active,Regulatory Digest
+D067,REG-271,Regulatory Affairs/Digests/Regulatory Digest FINRA Rule 2210 - FINAL.html,Active,Regulatory Digest
+D068,REG-711,Regulatory Affairs/Digests/regulatory_digest_finra_rule_11870_2025.md,Active,Regulatory Digest
+D069,REG-565,Regulatory Affairs/Digests/Regulatory Digest FINRA Rule 4210 - FINAL.md,Active,Regulatory Digest
+D070,REG-488,Regulatory Affairs/Digests/regulatory_digest_finra_rule_3210_2025.html,Active,Regulatory Digest
+D071,REG-398,Regulatory Affairs/Digests/regulatory_digest_finra_rule_3270_2025.html,Active,Regulatory Digest
+D072,REG-895,Regulatory Affairs/Digests/Regulatory Digest FINRA Rule 4530.md,Active,Regulatory Digest
+D073,REG-699,Regulatory Affairs/Digests/Regulatory Digest SEA Rule 17a-4.html,Active,Regulatory Digest
+D074,REG-170,Regulatory Affairs/Digests/Regulatory Digest Regulation S-P - FINAL.md,Active,Regulatory Digest
+D075,REG-573,Regulatory Affairs/Digests/regulatory_digest_regulation_best_interest_2024.md,Active,Regulatory Digest
+D076,REG-391,Regulatory Affairs/Digests/Regulatory Digest PTE 2020-02.html,Active,Regulatory Digest
+D077,REG-671,Regulatory Affairs/Digests/Regulatory Digest Investment Company Act Rule 2a-5 - FINAL.html,Active,Regulatory Digest
+D078,CB-2025-78,Compliance Bulletins/2025-10-10 Compliance Bulletin changes to Books and Records Retention.html,Active,Compliance Bulletin
+D079,CB-2026-77,Compliance Bulletins/FW Compliance Bulletin changes to Margin Lending.txt,Active,Compliance Bulletin
+D080,CB-2026-29,Compliance Bulletins/2026-02-13 Compliance Bulletin changes to Advisory Fee Billing and Corr.txt,Active,Compliance Bulletin
+D081,CB-2025-74,Compliance Bulletins/2025-11-12 Compliance Bulletin changes to Disbursements Wires and Third.html,Active,Compliance Bulletin
+D082,CB-2026-58,Compliance Bulletins/2026-05-01 Compliance Bulletin changes to Communications with the Publi.txt,Active,Compliance Bulletin
+D083,CB-2026-94,Compliance Bulletins/2026-04-10 Compliance Bulletin changes to Gifts and Business Entertainm.html,Active,Compliance Bulletin
+D084,CB-2025-51,Compliance Bulletins/2025-02-19 Compliance Bulletin changes to Protection of Senior and Vuln.txt,Active,Compliance Bulletin
+D085,CB-2025-98,Compliance Bulletins/FW Compliance Bulletin changes to Rollover Recommenda.txt,Active,Compliance Bulletin
+D086,CB-2025-32,Compliance Bulletins/2025-08-07 Compliance Bulletin changes to Customer Complaint Handling a.txt,Active,Compliance Bulletin
+D087,CB-2025-94,Compliance Bulletins/2025-05-28 Compliance Bulletin changes to Supervision and Review of Cor.html,Active,Compliance Bulletin
+D088,CB-2025-82,Compliance Bulletins/FW Compliance Bulletin changes to Personal Trading an.html,Active,Compliance Bulletin
+D089,FAQ-WPR-99,Workplace Retirement/hardship_distributions_and_participant_loans_-_frequently_asked_questions_2026.md,Active,FAQ
+D090,FAQ-AM-56,Asset Management/fund_valuation_and_nav_error_correction_-_frequently_asked_questions_2025.html,Active,FAQ
+D091,FAQ-BRK-23,Brokerage Services/Disbursements Wires and Third-Party Payments - Frequently Asked Questions - FINAL.html,Active,FAQ
+D092,FAQ-ENT-63,Enterprise Compliance/Anti-Money Laundering and Customer Identification Program - Frequently Asked Questions.md,Active,FAQ
+D093,FAQ-ENT-83,Enterprise Compliance/Gifts and Business Entertainment - Frequently Asked Questions - FINAL.html,Active,FAQ
+D094,FAQ-ENT-40,Enterprise Compliance/Privacy and Safeguarding of Customer Information - Frequently Asked Questions.md,Active,FAQ
+D095,FAQ-ENT-57,Enterprise Compliance/Personal Trading and Code of Ethics - Frequently Asked Questions.md,Active,FAQ
+D096,FAQ-ENT-58,Enterprise Compliance/Customer Complaint Handling and Regulatory Reporting - Frequently Asked Questions - FINAL.md,Active,FAQ
+D097,FAQ-WA-77,Wealth Advisory/Advisory Fee Billing and Corrections - Frequently Asked Questions - FINAL.md,Active,FAQ
+D098,DA-3861,Enterprise Compliance/Procedures/desk_aid_-_complaint_intake_and_resolution_2023.txt,Active,Desk Aid
+D099,DA-3376,Enterprise Compliance/Procedures/Desk Aid - Personal Trade Pre-Clearance.txt,Active,Desk Aid
+D100,DA-1279,Wealth Advisory/desk_aid_-_recommendation_review_2024.txt,Active,Desk Aid
+D101,DA-5355,Brokerage Services/Procedures/Desk Aid - Daily Margin Call Processing - FINAL.txt,Active,Desk Aid
+D102,DA-1806,Brokerage Services/Desk Aid - Outgoing Wire Processing - FINAL.pdf,Active,Desk Aid
+D103,DA-8891,Asset Management/desk_aid_-_nav_error_correction_2023.txt,Active,Desk Aid
+D104,DA-5981,Enterprise Compliance/desk_aid_-_gift_and_entertainment_logging_2025.pdf,Active,Desk Aid
+D105,DA-5652,Workplace Retirement/Procedures/Desk Aid - Rollover Recommendation Processing.pdf,Active,Desk Aid
+D106,RC-MIN-2025-Q2,Committee/Risk and Compliance/Risk and Compliance Committee - Minutes Q2 2025.docx,Active,Committee Minutes
+D107,RC-MIN-2025-Q3,Committee/Risk and Compliance/risk_and_compliance_committee_-_minutes_q3_2025_2025.pdf,Active,Committee Minutes
+D108,RC-MIN-2025-Q4,Committee/Risk and Compliance/risk_and_compliance_committee_-_minutes_q4_2025_2026.pdf,Active,Committee Minutes
+D109,RC-MIN-2026-Q1,Committee/Risk and Compliance/Risk and Compliance Committee - Minutes Q1 2026 - FINAL.docx,Active,Committee Minutes
+D110,RC-MIN-2026-Q2,Committee/Risk and Compliance/Risk and Compliance Committee - Minutes Q2 2026 - FINAL.pdf,Active,Committee Minutes
+D111,RC-MIN-2026-Q3,Committee/Risk and Compliance/Risk and Compliance Committee - Minutes Q3 2026.pdf,Active,Committee Minutes
+D112,POL-ENT-419,Enterprise Compliance/Drafts/Artificial Intelligence and Model Use Governance Policy DRAFT v0.3 - comments JM.pdf,Draft,Policy
+D113,MISC-262,_misc/Office closure - Thanksgiving week - FINAL.txt,Active,Other
+D114,MISC-181,_misc/How to reset your network password.txt,Active,Other
+D115,MISC-108,_misc/town_hall_agenda_2023.txt,Active,Other
+D116,MISC-664,_misc/this_folder_has_moved_2025.txt,Active,Other
+D117,MISC-455,_misc/GFT-L2 courtesy letter template.txt,Active,Other

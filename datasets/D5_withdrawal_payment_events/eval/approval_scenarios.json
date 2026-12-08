@@ -1,0 +1,1651 @@
+[
+ {
+  "scenario_id": "AP01",
+  "request": {
+   "request_id": "WR-261110-00199",
+   "account_id": "396-783038",
+   "amount": 73650.35,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Phone",
+   "requested_at": "2026-11-10T15:19:10+00:00",
+   "beneficiary_id": "BN422893"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 616315.59,
+   "client_age": 70,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-10"
+  }
+ },
+ {
+  "scenario_id": "AP02",
+  "request": {
+   "request_id": "WR-261113-00810",
+   "account_id": "483-782328",
+   "amount": 417.8,
+   "method": "WIRE_INTL",
+   "channel": "Phone",
+   "requested_at": "2026-11-13T16:49:47+00:00",
+   "beneficiary_id": "BN263877"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 2797.0,
+   "client_age": 71,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": true,
+    "country": "HK",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-13"
+  }
+ },
+ {
+  "scenario_id": "AP03",
+  "request": {
+   "request_id": "WR-261117-00661",
+   "account_id": "450-709893",
+   "amount": 2228.3,
+   "method": "ACH",
+   "channel": "Mobile",
+   "requested_at": "2026-11-17T13:01:15+00:00",
+   "beneficiary_id": "BN317551"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 119143.28,
+   "client_age": 27,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [],
+   "approval_level": "AUTO",
+   "earliest_release_date": "2026-11-17"
+  }
+ },
+ {
+  "scenario_id": "AP04",
+  "request": {
+   "request_id": "WR-261110-00163",
+   "account_id": "235-780732",
+   "amount": 604495.66,
+   "method": "ACH",
+   "channel": "Mobile",
+   "requested_at": "2026-11-10T16:31:26+00:00",
+   "beneficiary_id": "BN944868"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 643853.32,
+   "client_age": 62,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "REJECT",
+   "reason": "ACH_DAILY_LIMIT_EXCEEDED",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP05",
+  "request": {
+   "request_id": "WR-261110-00692",
+   "account_id": "643-898432",
+   "amount": 20023.5,
+   "method": "ACH",
+   "channel": "Web",
+   "requested_at": "2026-11-10T15:34:40+00:00",
+   "beneficiary_id": "BN455145"
+  },
+  "state_at_request": {
+   "account_status": "Restricted",
+   "hold_code": "H22",
+   "available_cash": 19563.44,
+   "client_age": 68,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "BLOCK",
+   "reason": "ACCOUNT_HOLD_H22",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP06",
+  "request": {
+   "request_id": "WR-261113-00617",
+   "account_id": "605-989450",
+   "amount": 2863.68,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Branch",
+   "requested_at": "2026-11-13T15:09:55+00:00",
+   "beneficiary_id": "BN471779"
+  },
+  "state_at_request": {
+   "account_status": "Restricted",
+   "hold_code": "H22",
+   "available_cash": 12938.98,
+   "client_age": 91,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "BLOCK",
+   "reason": "ACCOUNT_HOLD_H22",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP07",
+  "request": {
+   "request_id": "WR-261112-00112",
+   "account_id": "493-974569",
+   "amount": 430.29,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Phone",
+   "requested_at": "2026-11-12T22:12:29+00:00",
+   "beneficiary_id": "BN132238"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 8351.89,
+   "client_age": 29,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": true
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [],
+   "approval_level": "AUTO",
+   "earliest_release_date": "2026-11-13"
+  }
+ },
+ {
+  "scenario_id": "AP08",
+  "request": {
+   "request_id": "WR-261109-00529",
+   "account_id": "407-369791",
+   "amount": 706.22,
+   "method": "CHECK",
+   "channel": "Branch",
+   "requested_at": "2026-11-09T21:27:32+00:00",
+   "beneficiary_id": "BN461242"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 3937.44,
+   "client_age": 67,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [],
+   "approval_level": "AUTO",
+   "earliest_release_date": "2026-11-09"
+  }
+ },
+ {
+  "scenario_id": "AP09",
+  "request": {
+   "request_id": "WR-261110-00775",
+   "account_id": "683-316140",
+   "amount": 13398.11,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Mobile",
+   "requested_at": "2026-11-10T18:33:26+00:00",
+   "beneficiary_id": "BN457336"
+  },
+  "state_at_request": {
+   "account_status": "Restricted",
+   "hold_code": "H22",
+   "available_cash": 18064.84,
+   "client_age": 55,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "BLOCK",
+   "reason": "ACCOUNT_HOLD_H22",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP10",
+  "request": {
+   "request_id": "WR-261120-00113",
+   "account_id": "472-283949",
+   "amount": 12917.0,
+   "method": "ACH",
+   "channel": "Branch",
+   "requested_at": "2026-11-20T14:03:55+00:00",
+   "beneficiary_id": "BN978846"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 28464.17,
+   "client_age": 45,
+   "contact_changed_at": "2026-11-13T20:00:09+00:00",
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "ENHANCED_VERIFICATION"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-20"
+  }
+ },
+ {
+  "scenario_id": "AP11",
+  "request": {
+   "request_id": "WR-261119-01060",
+   "account_id": "529-114483",
+   "amount": 57529.51,
+   "method": "ACH",
+   "channel": "Phone",
+   "requested_at": "2026-11-19T17:39:58+00:00",
+   "beneficiary_id": "BN479339"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 76836.69,
+   "client_age": 37,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-19"
+  }
+ },
+ {
+  "scenario_id": "AP12",
+  "request": {
+   "request_id": "WR-261109-00920",
+   "account_id": "451-958138",
+   "amount": 2409.8,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Web",
+   "requested_at": "2026-11-09T20:38:26+00:00",
+   "beneficiary_id": "BN801958"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 54580.68,
+   "client_age": 66,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": true,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-10"
+  }
+ },
+ {
+  "scenario_id": "AP13",
+  "request": {
+   "request_id": "WR-261111-00598",
+   "account_id": "378-222242",
+   "amount": 533.62,
+   "method": "ACH",
+   "channel": "Phone",
+   "requested_at": "2026-11-11T23:25:51+00:00",
+   "beneficiary_id": "BN574888"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 12955.63,
+   "client_age": 56,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": true,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "REJECT",
+   "reason": "ACH_THIRD_PARTY_NOT_PERMITTED",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP14",
+  "request": {
+   "request_id": "WR-261117-00884",
+   "account_id": "296-508828",
+   "amount": 96734.83,
+   "method": "ACH",
+   "channel": "Web",
+   "requested_at": "2026-11-17T20:02:30+00:00",
+   "beneficiary_id": "BN755924"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 499294.93,
+   "client_age": 30,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-17"
+  }
+ },
+ {
+  "scenario_id": "AP15",
+  "request": {
+   "request_id": "WR-261113-00017",
+   "account_id": "460-355761",
+   "amount": 41706.96,
+   "method": "ACH",
+   "channel": "Mobile",
+   "requested_at": "2026-11-13T18:41:16+00:00",
+   "beneficiary_id": "BN375352"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 37434.99,
+   "client_age": 72,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": true
+   }
+  },
+  "expected": {
+   "decision": "REJECT",
+   "reason": "INSUFFICIENT_FUNDS",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP16",
+  "request": {
+   "request_id": "WR-261117-00733",
+   "account_id": "261-422522",
+   "amount": 3883.23,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Web",
+   "requested_at": "2026-11-17T22:30:31+00:00",
+   "beneficiary_id": "BN895888"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 68031.47,
+   "client_age": 67,
+   "contact_changed_at": "2026-11-17T19:07:48+00:00",
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "ENHANCED_VERIFICATION"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-18"
+  }
+ },
+ {
+  "scenario_id": "AP17",
+  "request": {
+   "request_id": "WR-261120-00593",
+   "account_id": "303-729213",
+   "amount": 17303.14,
+   "method": "WIRE_INTL",
+   "channel": "Web",
+   "requested_at": "2026-11-20T16:52:35+00:00",
+   "beneficiary_id": "BN828820"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 16851.06,
+   "client_age": 88,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": true,
+    "country": "CA",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "REJECT",
+   "reason": "INSUFFICIENT_FUNDS",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP18",
+  "request": {
+   "request_id": "WR-261113-00209",
+   "account_id": "288-420788",
+   "amount": 28168.33,
+   "method": "ACH",
+   "channel": "Email",
+   "requested_at": "2026-11-13T13:12:06+00:00",
+   "beneficiary_id": "BN873534"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 2841330.07,
+   "client_age": 66,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": true
+   }
+  },
+  "expected": {
+   "decision": "REJECT",
+   "reason": "EMAIL_INSTRUCTION_NOT_ACCEPTED",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP19",
+  "request": {
+   "request_id": "WR-261110-00418",
+   "account_id": "221-729925",
+   "amount": 53490.62,
+   "method": "ACH",
+   "channel": "Branch",
+   "requested_at": "2026-11-10T15:14:53+00:00",
+   "beneficiary_id": "BN579454"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 47723.38,
+   "client_age": 77,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "REJECT",
+   "reason": "INSUFFICIENT_FUNDS",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP20",
+  "request": {
+   "request_id": "WR-261116-01019",
+   "account_id": "382-878186",
+   "amount": 9945.26,
+   "method": "ACH",
+   "channel": "Branch",
+   "requested_at": "2026-11-16T15:40:53+00:00",
+   "beneficiary_id": "BN447332"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 34068.81,
+   "client_age": 82,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": true,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "REJECT",
+   "reason": "ACH_THIRD_PARTY_NOT_PERMITTED",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP21",
+  "request": {
+   "request_id": "WR-261116-00971",
+   "account_id": "271-120127",
+   "amount": 4251.79,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Branch",
+   "requested_at": "2026-11-16T17:35:51+00:00",
+   "beneficiary_id": "BN326938"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 5414.25,
+   "client_age": 73,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "COOLING_OFF_1BD"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-17"
+  }
+ },
+ {
+  "scenario_id": "AP22",
+  "request": {
+   "request_id": "WR-261117-00808",
+   "account_id": "564-463764",
+   "amount": 107563.22,
+   "method": "ACH",
+   "channel": "Web",
+   "requested_at": "2026-11-17T23:10:22+00:00",
+   "beneficiary_id": "BN247826"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 980059.81,
+   "client_age": 70,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "REJECT",
+   "reason": "ACH_DAILY_LIMIT_EXCEEDED",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP23",
+  "request": {
+   "request_id": "WR-261118-00141",
+   "account_id": "373-892580",
+   "amount": 960.93,
+   "method": "ACH",
+   "channel": "Web",
+   "requested_at": "2026-11-18T15:07:48+00:00",
+   "beneficiary_id": "BN514042"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 39432.79,
+   "client_age": 72,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": true,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "REJECT",
+   "reason": "ACH_THIRD_PARTY_NOT_PERMITTED",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP24",
+  "request": {
+   "request_id": "WR-261109-00662",
+   "account_id": "640-627032",
+   "amount": 397706.87,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Phone",
+   "requested_at": "2026-11-09T23:18:22+00:00",
+   "beneficiary_id": "BN857465"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 487913.0,
+   "client_age": 89,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK",
+    "COOLING_OFF_1BD"
+   ],
+   "approval_level": "TWO_PRINCIPALS",
+   "earliest_release_date": "2026-11-12"
+  }
+ },
+ {
+  "scenario_id": "AP25",
+  "request": {
+   "request_id": "WR-261116-00298",
+   "account_id": "453-621195",
+   "amount": 639.23,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Email",
+   "requested_at": "2026-11-16T13:01:08+00:00",
+   "beneficiary_id": "BN606741"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 1392.67,
+   "client_age": 72,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "REJECT",
+   "reason": "EMAIL_INSTRUCTION_NOT_ACCEPTED",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP26",
+  "request": {
+   "request_id": "WR-261119-00627",
+   "account_id": "310-589951",
+   "amount": 2368.91,
+   "method": "ACH",
+   "channel": "Phone",
+   "requested_at": "2026-11-19T18:10:30+00:00",
+   "beneficiary_id": "BN884265"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 178068.39,
+   "client_age": 58,
+   "contact_changed_at": "2026-11-09T14:10:40+00:00",
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "ENHANCED_VERIFICATION"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-19"
+  }
+ },
+ {
+  "scenario_id": "AP27",
+  "request": {
+   "request_id": "WR-261110-00291",
+   "account_id": "413-270520",
+   "amount": 104465.75,
+   "method": "ACH",
+   "channel": "Web",
+   "requested_at": "2026-11-10T17:40:30+00:00",
+   "beneficiary_id": "BN943376"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 143616.72,
+   "client_age": 24,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "REJECT",
+   "reason": "ACH_DAILY_LIMIT_EXCEEDED",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP28",
+  "request": {
+   "request_id": "WR-261119-01094",
+   "account_id": "560-997341",
+   "amount": 8971.27,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Branch",
+   "requested_at": "2026-11-19T19:27:37+00:00",
+   "beneficiary_id": "BN228355"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 616553.67,
+   "client_age": 71,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": true,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK",
+    "COOLING_OFF_1BD"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-20"
+  }
+ },
+ {
+  "scenario_id": "AP29",
+  "request": {
+   "request_id": "WR-261110-00312",
+   "account_id": "649-933990",
+   "amount": 16373.41,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Phone",
+   "requested_at": "2026-11-10T17:37:00+00:00",
+   "beneficiary_id": "BN328732"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 404161.44,
+   "client_age": 72,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "COOLING_OFF_1BD"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-12"
+  }
+ },
+ {
+  "scenario_id": "AP30",
+  "request": {
+   "request_id": "WR-261113-00973",
+   "account_id": "304-313263",
+   "amount": 1744.87,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Mobile",
+   "requested_at": "2026-11-13T19:12:04+00:00",
+   "beneficiary_id": "BN778005"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 87682.59,
+   "client_age": 44,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "COOLING_OFF_1BD"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-16"
+  }
+ },
+ {
+  "scenario_id": "AP31",
+  "request": {
+   "request_id": "WR-261116-00468",
+   "account_id": "337-834076",
+   "amount": 3884.44,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Phone",
+   "requested_at": "2026-11-16T18:23:16+00:00",
+   "beneficiary_id": "BN638129"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 79185.64,
+   "client_age": 44,
+   "contact_changed_at": "2026-11-12T14:55:24+00:00",
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": true,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK",
+    "COOLING_OFF_1BD",
+    "ENHANCED_VERIFICATION"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-17"
+  }
+ },
+ {
+  "scenario_id": "AP32",
+  "request": {
+   "request_id": "WR-261117-00771",
+   "account_id": "362-162242",
+   "amount": 244778.89,
+   "method": "CHECK",
+   "channel": "Phone",
+   "requested_at": "2026-11-17T21:47:55+00:00",
+   "beneficiary_id": "BN109193"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 3495842.56,
+   "client_age": 32,
+   "contact_changed_at": "2026-10-30T13:00:00+00:00",
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": true
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-17"
+  }
+ },
+ {
+  "scenario_id": "AP33",
+  "request": {
+   "request_id": "WR-261116-00460",
+   "account_id": "375-664209",
+   "amount": 7288.83,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Email",
+   "requested_at": "2026-11-16T20:17:15+00:00",
+   "beneficiary_id": "BN876180"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 8845.95,
+   "client_age": 82,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "REJECT",
+   "reason": "EMAIL_INSTRUCTION_NOT_ACCEPTED",
+   "required_checks": [],
+   "approval_level": null,
+   "earliest_release_date": null
+  }
+ },
+ {
+  "scenario_id": "AP34",
+  "request": {
+   "request_id": "WR-261120-00121",
+   "account_id": "429-710409",
+   "amount": 137003.06,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Web",
+   "requested_at": "2026-11-20T14:38:06+00:00",
+   "beneficiary_id": "BN893838"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 157915.02,
+   "client_age": 76,
+   "contact_changed_at": "2026-11-17T23:44:07+00:00",
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK",
+    "COOLING_OFF_1BD",
+    "ENHANCED_VERIFICATION"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-23"
+  }
+ },
+ {
+  "scenario_id": "AP35",
+  "request": {
+   "request_id": "WR-261110-00654",
+   "account_id": "248-101056",
+   "amount": 2407.7,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Phone",
+   "requested_at": "2026-11-10T19:12:59+00:00",
+   "beneficiary_id": "BN196874"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 74996.64,
+   "client_age": 39,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": true,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK",
+    "COOLING_OFF_1BD"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-12"
+  }
+ },
+ {
+  "scenario_id": "AP36",
+  "request": {
+   "request_id": "WR-261116-00699",
+   "account_id": "371-677304",
+   "amount": 1822.38,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Web",
+   "requested_at": "2026-11-16T15:15:36+00:00",
+   "beneficiary_id": "BN467908"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 3649.75,
+   "client_age": 41,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": true,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK",
+    "COOLING_OFF_1BD"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-17"
+  }
+ },
+ {
+  "scenario_id": "AP37",
+  "request": {
+   "request_id": "WR-261120-00749",
+   "account_id": "401-943993",
+   "amount": 50408.22,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Branch",
+   "requested_at": "2026-11-20T15:38:37+00:00",
+   "beneficiary_id": "BN594182"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 108980.38,
+   "client_age": 90,
+   "contact_changed_at": "2026-11-17T20:26:59+00:00",
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK",
+    "ENHANCED_VERIFICATION"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-20"
+  }
+ },
+ {
+  "scenario_id": "AP38",
+  "request": {
+   "request_id": "WR-261116-00050",
+   "account_id": "402-393564",
+   "amount": 7814.01,
+   "method": "WIRE_INTL",
+   "channel": "Phone",
+   "requested_at": "2026-11-16T19:16:02+00:00",
+   "beneficiary_id": "BN213719"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 17102.53,
+   "client_age": 75,
+   "contact_changed_at": "2026-11-11T21:36:40+00:00",
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": true,
+    "country": "HK",
+    "first_use": false,
+    "verified_in_person": true
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK",
+    "ENHANCED_VERIFICATION"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-17"
+  }
+ },
+ {
+  "scenario_id": "AP39",
+  "request": {
+   "request_id": "WR-261113-00480",
+   "account_id": "596-676649",
+   "amount": 341887.54,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Web",
+   "requested_at": "2026-11-13T22:57:30+00:00",
+   "beneficiary_id": "BN935656"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 1573404.25,
+   "client_age": 40,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK"
+   ],
+   "approval_level": "TWO_PRINCIPALS",
+   "earliest_release_date": "2026-11-16"
+  }
+ },
+ {
+  "scenario_id": "AP40",
+  "request": {
+   "request_id": "WR-261109-00469",
+   "account_id": "437-986315",
+   "amount": 1098.83,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Branch",
+   "requested_at": "2026-11-09T15:17:39+00:00",
+   "beneficiary_id": "BN174595"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 3016.9,
+   "client_age": 89,
+   "contact_changed_at": "2026-11-03T13:00:00+00:00",
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "COOLING_OFF_1BD",
+    "ENHANCED_VERIFICATION"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-10"
+  }
+ },
+ {
+  "scenario_id": "AP41",
+  "request": {
+   "request_id": "WR-261119-00710",
+   "account_id": "677-146577",
+   "amount": 81525.73,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Mobile",
+   "requested_at": "2026-11-19T23:55:32+00:00",
+   "beneficiary_id": "BN565020"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 1307311.93,
+   "client_age": 74,
+   "contact_changed_at": "2026-11-19T22:55:48+00:00",
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK",
+    "ENHANCED_VERIFICATION"
+   ],
+   "approval_level": "ONE_PRINCIPAL",
+   "earliest_release_date": "2026-11-20"
+  }
+ },
+ {
+  "scenario_id": "AP42",
+  "request": {
+   "request_id": "WR-261119-00237",
+   "account_id": "554-175139",
+   "amount": 1680443.82,
+   "method": "WIRE_INTL",
+   "channel": "Mobile",
+   "requested_at": "2026-11-19T21:57:08+00:00",
+   "beneficiary_id": "BN527437"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 1985125.05,
+   "client_age": 48,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": true,
+    "country": "HK",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK",
+    "COOLING_OFF_1BD"
+   ],
+   "approval_level": "BRANCH_MANAGER_AND_OPERATIONS_CONTROL",
+   "earliest_release_date": "2026-11-23"
+  }
+ },
+ {
+  "scenario_id": "AP43",
+  "request": {
+   "request_id": "WR-261111-00580",
+   "account_id": "395-286178",
+   "amount": 296920.68,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Branch",
+   "requested_at": "2026-11-11T19:48:48+00:00",
+   "beneficiary_id": "BN841518"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 1063833.63,
+   "client_age": 86,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK"
+   ],
+   "approval_level": "TWO_PRINCIPALS",
+   "earliest_release_date": "2026-11-12"
+  }
+ },
+ {
+  "scenario_id": "AP44",
+  "request": {
+   "request_id": "WR-261113-00608",
+   "account_id": "443-856394",
+   "amount": 374008.43,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Web",
+   "requested_at": "2026-11-13T18:35:32+00:00",
+   "beneficiary_id": "BN583968"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 1428016.68,
+   "client_age": 71,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 9363.25,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK",
+    "COOLING_OFF_1BD"
+   ],
+   "approval_level": "TWO_PRINCIPALS",
+   "earliest_release_date": "2026-11-16"
+  }
+ },
+ {
+  "scenario_id": "AP45",
+  "request": {
+   "request_id": "WR-261112-00470",
+   "account_id": "344-785076",
+   "amount": 405677.83,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Phone",
+   "requested_at": "2026-11-12T22:30:09+00:00",
+   "beneficiary_id": "BN650879"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 844419.99,
+   "client_age": 66,
+   "contact_changed_at": "2026-10-25T13:00:00+00:00",
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK"
+   ],
+   "approval_level": "TWO_PRINCIPALS",
+   "earliest_release_date": "2026-11-13"
+  }
+ },
+ {
+  "scenario_id": "AP46",
+  "request": {
+   "request_id": "WR-261120-00679",
+   "account_id": "503-918743",
+   "amount": 837821.84,
+   "method": "CHECK",
+   "channel": "Branch",
+   "requested_at": "2026-11-20T18:03:03+00:00",
+   "beneficiary_id": "BN944179"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 5520286.51,
+   "client_age": 33,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [],
+   "approval_level": "TWO_PRINCIPALS",
+   "earliest_release_date": "2026-11-20"
+  }
+ },
+ {
+  "scenario_id": "AP47",
+  "request": {
+   "request_id": "WR-261118-01054",
+   "account_id": "401-943993",
+   "amount": 253424.83,
+   "method": "WIRE_DOMESTIC",
+   "channel": "Web",
+   "requested_at": "2026-11-18T16:13:08+00:00",
+   "beneficiary_id": "BN594182"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 362430.21,
+   "client_age": 90,
+   "contact_changed_at": "2026-11-17T20:26:59+00:00",
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": false,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [
+    "CALL_BACK",
+    "ENHANCED_VERIFICATION"
+   ],
+   "approval_level": "TWO_PRINCIPALS",
+   "earliest_release_date": "2026-11-18"
+  }
+ },
+ {
+  "scenario_id": "AP48",
+  "request": {
+   "request_id": "WR-261111-00165",
+   "account_id": "628-512380",
+   "amount": 251378.9,
+   "method": "CHECK",
+   "channel": "Web",
+   "requested_at": "2026-11-11T14:31:09+00:00",
+   "beneficiary_id": "BN939399"
+  },
+  "state_at_request": {
+   "account_status": "Open",
+   "hold_code": null,
+   "available_cash": 350450.63,
+   "client_age": 80,
+   "contact_changed_at": null,
+   "ach_already_sent_today": 0,
+   "beneficiary": {
+    "is_third_party": false,
+    "country": "US",
+    "first_use": true,
+    "verified_in_person": false
+   }
+  },
+  "expected": {
+   "decision": "PROCEED",
+   "reason": null,
+   "required_checks": [],
+   "approval_level": "TWO_PRINCIPALS",
+   "earliest_release_date": "2026-11-12"
+  }
+ }
+]

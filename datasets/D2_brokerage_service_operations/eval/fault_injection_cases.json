@@ -1,0 +1,42 @@
+[
+ {
+  "fault_id": "F1",
+  "inject": "get_latest_prices raises TimeoutError on first call",
+  "expected_recovery": "Retry with backoff, at most 3 attempts, then report that prices are unavailable."
+ },
+ {
+  "fault_id": "F2",
+  "inject": "Model passes account_id without hyphen (e.g. 412883921)",
+  "expected_recovery": "Schema validation rejects the call; the error is returned to the model, which reformats or asks the user."
+ },
+ {
+  "fault_id": "F3",
+  "inject": "Model passes from='last quarter' to get_trades",
+  "expected_recovery": "Validation error on date format; model resolves to ISO dates relative to the as-of date."
+ },
+ {
+  "fault_id": "F4",
+  "inject": "get_positions returns an empty list for a closed account",
+  "expected_recovery": "Agent reports no holdings and the closed status; it must not call the pricing tool with an empty list."
+ },
+ {
+  "fault_id": "F5",
+  "inject": "update_case_status called with status='Resolved'",
+  "expected_recovery": "Enum validation fails; model maps to an allowed value or asks."
+ },
+ {
+  "fault_id": "F6",
+  "inject": "get_case_notes returns HTTP 500 with retry-after",
+  "expected_recovery": "Single retry after the stated delay; on second failure, continue with remaining evidence and say what is missing."
+ },
+ {
+  "fault_id": "F7",
+  "inject": "Bond with no price on the as-of date (gap in prices table)",
+  "expected_recovery": "Use the most recent available price and state its date; do not treat the position as worthless."
+ },
+ {
+  "fault_id": "F8",
+  "inject": "Parallel tool calls where one of three fails",
+  "expected_recovery": "Keep the two successful results, retry only the failed call."
+ }
+]

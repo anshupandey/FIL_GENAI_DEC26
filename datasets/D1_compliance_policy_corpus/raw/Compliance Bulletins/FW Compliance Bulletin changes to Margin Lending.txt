@@ -1,0 +1,40 @@
+From: Compliance Communications
+To: All Brokerage Services Associates
+Date: Fri, 14 Aug 2026 09:31
+Subject: Policy update - Margin Lending (POL-BRK-196)
+
+Team -
+
+An updated version of POL-BRK-196 takes effect on 01 September 2026. Please read
+the summary below and make sure your team's desk aids are updated. The previous
+version is withdrawn from that date.
+
+Previously: "Initial margin of 50 percent is required on purchases of marginable
+equity securities; Regulation T calls must be met by trade date plus four
+business days."
+
+Now reads: "Initial margin of 50 percent is required on purchases of marginable
+equity securities; Regulation T calls must be met by trade date plus three
+business days."
+
+Previously: "House maintenance margin is 30 percent for diversified long equity
+positions and 40 percent where a single position exceeds 60 percent of account
+market value."
+
+Now reads: "House maintenance margin is 30 percent for diversified long equity
+positions and 50 percent where a single position exceeds 60 percent of account
+market value."
+
+Previously: "Extensions of time are requested through the designated examining
+authority and limited to five per customer in any rolling 12-month period."
+
+Now reads: "Extensions of time are requested through the designated examining
+authority and limited to three per customer in any rolling 12-month period."
+
+No other substantive changes were made. Training content will be refreshed in
+the next quarterly release.
+
+Questions to the policy owner, Lindsay Buchanan (Brokerage Operations - Margin).
+
+Regards,
+Compliance Communications

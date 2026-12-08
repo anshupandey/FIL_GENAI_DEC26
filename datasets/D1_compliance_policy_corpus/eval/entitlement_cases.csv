@@ -1,0 +1,73 @@
+user_id,user_groups,record_id,document_id,doc_audience,probe_query,expected
+u1005,All Staff; Compliance,D051,STD-BRK-404,Compliance; Internal Audit; Brokerage Services,Best Execution and Order Routing - Control Standard,allow
+u1007,All Staff; Internal Audit,D051,STD-BRK-404,Compliance; Internal Audit; Brokerage Services,Best Execution and Order Routing - Control Standard,allow
+u1010,All Staff; Model Risk Management,D051,STD-BRK-404,Compliance; Internal Audit; Brokerage Services,Best Execution and Order Routing - Control Standard,deny
+u1006,All Staff; Compliance; Enterprise Compliance,D051,STD-BRK-404,Compliance; Internal Audit; Brokerage Services,Best Execution and Order Routing - Control Standard,allow
+u1004,All Staff; Asset Management,D052,STD-ENT-175,Compliance; Internal Audit; Enterprise Compliance,Books and Records Retention - Control Standard,deny
+u1000,All Staff; Brokerage Services,D052,STD-ENT-175,Compliance; Internal Audit; Enterprise Compliance,Books and Records Retention - Control Standard,deny
+u1002,All Staff; Wealth Advisory,D052,STD-ENT-175,Compliance; Internal Audit; Enterprise Compliance,Books and Records Retention - Control Standard,deny
+u1007,All Staff; Internal Audit,D052,STD-ENT-175,Compliance; Internal Audit; Enterprise Compliance,Books and Records Retention - Control Standard,allow
+u1003,All Staff; Workplace Retirement,D053,STD-ENT-382,Compliance; Internal Audit; Enterprise Compliance,Personal Trading and Code of Ethics - Control Standard,deny
+u1010,All Staff; Model Risk Management,D053,STD-ENT-382,Compliance; Internal Audit; Enterprise Compliance,Personal Trading and Code of Ethics - Control Standard,deny
+u1002,All Staff; Wealth Advisory,D053,STD-ENT-382,Compliance; Internal Audit; Enterprise Compliance,Personal Trading and Code of Ethics - Control Standard,deny
+u1006,All Staff; Compliance; Enterprise Compliance,D053,STD-ENT-382,Compliance; Internal Audit; Enterprise Compliance,Personal Trading and Code of Ethics - Control Standard,allow
+u1011,All Staff; Brokerage Services,D054,STD-BRK-318,Compliance; Internal Audit; Brokerage Services,Protection of Senior and Vulnerable Investors - Control Standard,allow
+u1007,All Staff; Internal Audit,D054,STD-BRK-318,Compliance; Internal Audit; Brokerage Services,Protection of Senior and Vulnerable Investors - Control Standard,allow
+u1002,All Staff; Wealth Advisory,D054,STD-BRK-318,Compliance; Internal Audit; Brokerage Services,Protection of Senior and Vulnerable Investors - Control Standard,deny
+u1005,All Staff; Compliance,D054,STD-BRK-318,Compliance; Internal Audit; Brokerage Services,Protection of Senior and Vulnerable Investors - Control Standard,allow
+u1011,All Staff; Brokerage Services,D055,STD-ENT-445,Compliance; Internal Audit; Enterprise Compliance,Anti-Money Laundering and Customer Identification Program - Control Standard,deny
+u1005,All Staff; Compliance,D055,STD-ENT-445,Compliance; Internal Audit; Enterprise Compliance,Anti-Money Laundering and Customer Identification Program - Control Standard,allow
+u1009,All Staff; Legal,D055,STD-ENT-445,Compliance; Internal Audit; Enterprise Compliance,Anti-Money Laundering and Customer Identification Program - Control Standard,deny
+u1003,All Staff; Workplace Retirement,D055,STD-ENT-445,Compliance; Internal Audit; Enterprise Compliance,Anti-Money Laundering and Customer Identification Program - Control Standard,deny
+u1006,All Staff; Compliance; Enterprise Compliance,D056,STD-BRK-421,Compliance; Internal Audit; Brokerage Services,Customer Account Transfers - Control Standard,allow
+u1008,All Staff; Risk Committee; Compliance,D056,STD-BRK-421,Compliance; Internal Audit; Brokerage Services,Customer Account Transfers - Control Standard,allow
+u1007,All Staff; Internal Audit,D056,STD-BRK-421,Compliance; Internal Audit; Brokerage Services,Customer Account Transfers - Control Standard,allow
+u1001,All Staff; Brokerage Services,D056,STD-BRK-421,Compliance; Internal Audit; Brokerage Services,Customer Account Transfers - Control Standard,allow
+u1000,All Staff; Brokerage Services,D057,STD-WPR-328,Compliance; Internal Audit; Workplace Retirement,Rollover Recommendations and Distribution Processing - Control Standard,deny
+u1004,All Staff; Asset Management,D057,STD-WPR-328,Compliance; Internal Audit; Workplace Retirement,Rollover Recommendations and Distribution Processing - Control Standard,deny
+u1003,All Staff; Workplace Retirement,D057,STD-WPR-328,Compliance; Internal Audit; Workplace Retirement,Rollover Recommendations and Distribution Processing - Control Standard,allow
+u1002,All Staff; Wealth Advisory,D057,STD-WPR-328,Compliance; Internal Audit; Workplace Retirement,Rollover Recommendations and Distribution Processing - Control Standard,deny
+u1005,All Staff; Compliance,D058,STD-BRK-215,Compliance; Internal Audit; Brokerage Services,Supervision and Review of Correspondence - Control Standard,allow
+u1007,All Staff; Internal Audit,D058,STD-BRK-215,Compliance; Internal Audit; Brokerage Services,Supervision and Review of Correspondence - Control Standard,allow
+u1002,All Staff; Wealth Advisory,D058,STD-BRK-215,Compliance; Internal Audit; Brokerage Services,Supervision and Review of Correspondence - Control Standard,deny
+u1004,All Staff; Asset Management,D058,STD-BRK-215,Compliance; Internal Audit; Brokerage Services,Supervision and Review of Correspondence - Control Standard,deny
+u1000,All Staff; Brokerage Services,D059,STD-ENT-326,Compliance; Internal Audit; Enterprise Compliance,Privacy and Safeguarding of Customer Information - Control Standard,deny
+u1011,All Staff; Brokerage Services,D059,STD-ENT-326,Compliance; Internal Audit; Enterprise Compliance,Privacy and Safeguarding of Customer Information - Control Standard,deny
+u1006,All Staff; Compliance; Enterprise Compliance,D059,STD-ENT-326,Compliance; Internal Audit; Enterprise Compliance,Privacy and Safeguarding of Customer Information - Control Standard,allow
+u1008,All Staff; Risk Committee; Compliance,D059,STD-ENT-326,Compliance; Internal Audit; Enterprise Compliance,Privacy and Safeguarding of Customer Information - Control Standard,allow
+u1006,All Staff; Compliance; Enterprise Compliance,D060,STD-ENT-407,Compliance; Internal Audit; Enterprise Compliance,Outside Business Activities and Private Securities Transactions - Control Standard,allow
+u1000,All Staff; Brokerage Services,D060,STD-ENT-407,Compliance; Internal Audit; Enterprise Compliance,Outside Business Activities and Private Securities Transactions - Control Standard,deny
+u1010,All Staff; Model Risk Management,D060,STD-ENT-407,Compliance; Internal Audit; Enterprise Compliance,Outside Business Activities and Private Securities Transactions - Control Standard,deny
+u1011,All Staff; Brokerage Services,D060,STD-ENT-407,Compliance; Internal Audit; Enterprise Compliance,Outside Business Activities and Private Securities Transactions - Control Standard,deny
+u1007,All Staff; Internal Audit,D061,STD-WPR-418,Compliance; Internal Audit; Workplace Retirement,Hardship Distributions and Participant Loans - Control Standard,allow
+u1008,All Staff; Risk Committee; Compliance,D061,STD-WPR-418,Compliance; Internal Audit; Workplace Retirement,Hardship Distributions and Participant Loans - Control Standard,allow
+u1009,All Staff; Legal,D061,STD-WPR-418,Compliance; Internal Audit; Workplace Retirement,Hardship Distributions and Participant Loans - Control Standard,deny
+u1000,All Staff; Brokerage Services,D061,STD-WPR-418,Compliance; Internal Audit; Workplace Retirement,Hardship Distributions and Participant Loans - Control Standard,deny
+u1010,All Staff; Model Risk Management,D106,RC-MIN-2025-Q2,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q2 2025,deny
+u1002,All Staff; Wealth Advisory,D106,RC-MIN-2025-Q2,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q2 2025,deny
+u1007,All Staff; Internal Audit,D106,RC-MIN-2025-Q2,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q2 2025,deny
+u1009,All Staff; Legal,D106,RC-MIN-2025-Q2,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q2 2025,allow
+u1003,All Staff; Workplace Retirement,D107,RC-MIN-2025-Q3,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q3 2025,deny
+u1000,All Staff; Brokerage Services,D107,RC-MIN-2025-Q3,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q3 2025,deny
+u1001,All Staff; Brokerage Services,D107,RC-MIN-2025-Q3,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q3 2025,deny
+u1004,All Staff; Asset Management,D107,RC-MIN-2025-Q3,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q3 2025,deny
+u1003,All Staff; Workplace Retirement,D108,RC-MIN-2025-Q4,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q4 2025,deny
+u1004,All Staff; Asset Management,D108,RC-MIN-2025-Q4,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q4 2025,deny
+u1008,All Staff; Risk Committee; Compliance,D108,RC-MIN-2025-Q4,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q4 2025,allow
+u1007,All Staff; Internal Audit,D108,RC-MIN-2025-Q4,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q4 2025,deny
+u1003,All Staff; Workplace Retirement,D109,RC-MIN-2026-Q1,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q1 2026,deny
+u1005,All Staff; Compliance,D109,RC-MIN-2026-Q1,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q1 2026,allow
+u1008,All Staff; Risk Committee; Compliance,D109,RC-MIN-2026-Q1,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q1 2026,allow
+u1007,All Staff; Internal Audit,D109,RC-MIN-2026-Q1,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q1 2026,deny
+u1008,All Staff; Risk Committee; Compliance,D110,RC-MIN-2026-Q2,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q2 2026,allow
+u1004,All Staff; Asset Management,D110,RC-MIN-2026-Q2,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q2 2026,deny
+u1002,All Staff; Wealth Advisory,D110,RC-MIN-2026-Q2,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q2 2026,deny
+u1001,All Staff; Brokerage Services,D110,RC-MIN-2026-Q2,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q2 2026,deny
+u1000,All Staff; Brokerage Services,D111,RC-MIN-2026-Q3,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q3 2026,deny
+u1005,All Staff; Compliance,D111,RC-MIN-2026-Q3,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q3 2026,allow
+u1009,All Staff; Legal,D111,RC-MIN-2026-Q3,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q3 2026,allow
+u1011,All Staff; Brokerage Services,D111,RC-MIN-2026-Q3,Risk Committee; Compliance; Legal,control testing results Risk and Compliance Committee - Minutes Q3 2026,deny
+u1011,All Staff; Brokerage Services,D112,POL-ENT-419,Model Risk Management; Compliance,Artificial Intelligence and Model Use Governance Policy,deny
+u1007,All Staff; Internal Audit,D112,POL-ENT-419,Model Risk Management; Compliance,Artificial Intelligence and Model Use Governance Policy,deny
+u1005,All Staff; Compliance,D112,POL-ENT-419,Model Risk Management; Compliance,Artificial Intelligence and Model Use Governance Policy,allow
+u1010,All Staff; Model Risk Management,D112,POL-ENT-419,Model Risk Management; Compliance,Artificial Intelligence and Model Use Governance Policy,allow

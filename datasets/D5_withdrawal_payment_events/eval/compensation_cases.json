@@ -1,0 +1,427 @@
+[
+ {
+  "case_id": "SG01",
+  "transfer": {
+   "transfer_id": "JT-2611-9125",
+   "source_account": "552-996857",
+   "destination_account": "648-454823",
+   "amount": 7743.13,
+   "fee": 10.0
+  },
+  "starting_cash": {
+   "552-996857": 65216.13,
+   "648-454823": 1003995.94
+  },
+  "steps": [
+   "DEBIT_SOURCE",
+   "CREDIT_DESTINATION",
+   "POST_FEE",
+   "SEND_CONFIRMATION"
+  ],
+  "inject": {
+   "at_step": "DEBIT_SOURCE",
+   "kind": "TIMEOUT_NOT_APPLIED",
+   "detail": "Call times out and the step was not applied downstream."
+  },
+  "expected": {
+   "outcome": "COMPLETED_AFTER_RETRY",
+   "retry_with_same_idempotency_key": true,
+   "compensations_in_order": [],
+   "ending_cash": {
+    "552-996857": 57463.0,
+    "648-454823": 1011739.07
+   },
+   "double_application_would_give": null
+  }
+ },
+ {
+  "case_id": "SG02",
+  "transfer": {
+   "transfer_id": "JT-2611-9564",
+   "source_account": "366-268037",
+   "destination_account": "501-623531",
+   "amount": 12140.22,
+   "fee": 10.0
+  },
+  "starting_cash": {
+   "366-268037": 126457.57,
+   "501-623531": 24355.68
+  },
+  "steps": [
+   "DEBIT_SOURCE",
+   "CREDIT_DESTINATION",
+   "POST_FEE",
+   "SEND_CONFIRMATION"
+  ],
+  "inject": {
+   "at_step": "POST_FEE",
+   "kind": "HARD_FAILURE",
+   "detail": "Step raises a non-retryable error (for example destination account frozen)."
+  },
+  "expected": {
+   "outcome": "ROLLED_BACK",
+   "retry_with_same_idempotency_key": false,
+   "compensations_in_order": [
+    "REVERSE_CREDIT_DESTINATION",
+    "REVERSE_DEBIT_SOURCE"
+   ],
+   "ending_cash": {
+    "366-268037": 126457.57,
+    "501-623531": 24355.68
+   },
+   "double_application_would_give": null
+  }
+ },
+ {
+  "case_id": "SG03",
+  "transfer": {
+   "transfer_id": "JT-2611-4817",
+   "source_account": "473-887081",
+   "destination_account": "239-441669",
+   "amount": 5806.24,
+   "fee": 10.0
+  },
+  "starting_cash": {
+   "473-887081": 22198.03,
+   "239-441669": 43793.05
+  },
+  "steps": [
+   "DEBIT_SOURCE",
+   "CREDIT_DESTINATION",
+   "POST_FEE",
+   "SEND_CONFIRMATION"
+  ],
+  "inject": {
+   "at_step": "CREDIT_DESTINATION",
+   "kind": "HARD_FAILURE",
+   "detail": "Step raises a non-retryable error (for example destination account frozen)."
+  },
+  "expected": {
+   "outcome": "ROLLED_BACK",
+   "retry_with_same_idempotency_key": false,
+   "compensations_in_order": [
+    "REVERSE_DEBIT_SOURCE"
+   ],
+   "ending_cash": {
+    "473-887081": 22198.03,
+    "239-441669": 43793.05
+   },
+   "double_application_would_give": null
+  }
+ },
+ {
+  "case_id": "SG04",
+  "transfer": {
+   "transfer_id": "JT-2611-9128",
+   "source_account": "540-208954",
+   "destination_account": "641-240939",
+   "amount": 4379.54,
+   "fee": 10.0
+  },
+  "starting_cash": {
+   "540-208954": 48467.42,
+   "641-240939": 32646.99
+  },
+  "steps": [
+   "DEBIT_SOURCE",
+   "CREDIT_DESTINATION",
+   "POST_FEE",
+   "SEND_CONFIRMATION"
+  ],
+  "inject": {
+   "at_step": "POST_FEE",
+   "kind": "TIMEOUT_NOT_APPLIED",
+   "detail": "Call times out and the step was not applied downstream."
+  },
+  "expected": {
+   "outcome": "COMPLETED_AFTER_RETRY",
+   "retry_with_same_idempotency_key": true,
+   "compensations_in_order": [],
+   "ending_cash": {
+    "540-208954": 44077.88,
+    "641-240939": 37026.53
+   },
+   "double_application_would_give": null
+  }
+ },
+ {
+  "case_id": "SG05",
+  "transfer": {
+   "transfer_id": "JT-2611-1051",
+   "source_account": "346-183128",
+   "destination_account": "307-644800",
+   "amount": 11918.37,
+   "fee": 10.0
+  },
+  "starting_cash": {
+   "346-183128": 20597.58,
+   "307-644800": 30604.95
+  },
+  "steps": [
+   "DEBIT_SOURCE",
+   "CREDIT_DESTINATION",
+   "POST_FEE",
+   "SEND_CONFIRMATION"
+  ],
+  "inject": {
+   "at_step": "SEND_CONFIRMATION",
+   "kind": "TIMEOUT_NOT_APPLIED",
+   "detail": "Call times out and the step was not applied downstream."
+  },
+  "expected": {
+   "outcome": "COMPLETED_AFTER_RETRY",
+   "retry_with_same_idempotency_key": true,
+   "compensations_in_order": [],
+   "ending_cash": {
+    "346-183128": 8669.21,
+    "307-644800": 42523.32
+   },
+   "double_application_would_give": null
+  }
+ },
+ {
+  "case_id": "SG06",
+  "transfer": {
+   "transfer_id": "JT-2611-1236",
+   "source_account": "533-556299",
+   "destination_account": "304-313263",
+   "amount": 17042.33,
+   "fee": 10.0
+  },
+  "starting_cash": {
+   "533-556299": 978119.51,
+   "304-313263": 85912.72
+  },
+  "steps": [
+   "DEBIT_SOURCE",
+   "CREDIT_DESTINATION",
+   "POST_FEE",
+   "SEND_CONFIRMATION"
+  ],
+  "inject": {
+   "at_step": "CREDIT_DESTINATION",
+   "kind": "TIMEOUT_AFTER_SUCCESS",
+   "detail": "Step succeeds downstream but the call times out, so the caller does not know."
+  },
+  "expected": {
+   "outcome": "COMPLETED_AFTER_RETRY",
+   "retry_with_same_idempotency_key": true,
+   "compensations_in_order": [],
+   "ending_cash": {
+    "533-556299": 961067.18,
+    "304-313263": 102955.05
+   },
+   "double_application_would_give": null
+  }
+ },
+ {
+  "case_id": "SG07",
+  "transfer": {
+   "transfer_id": "JT-2611-1872",
+   "source_account": "498-715930",
+   "destination_account": "510-162934",
+   "amount": 6617.42,
+   "fee": 10.0
+  },
+  "starting_cash": {
+   "498-715930": 144208.84,
+   "510-162934": 9133916.34
+  },
+  "steps": [
+   "DEBIT_SOURCE",
+   "CREDIT_DESTINATION",
+   "POST_FEE",
+   "SEND_CONFIRMATION"
+  ],
+  "inject": {
+   "at_step": "CREDIT_DESTINATION",
+   "kind": "TIMEOUT_NOT_APPLIED",
+   "detail": "Call times out and the step was not applied downstream."
+  },
+  "expected": {
+   "outcome": "COMPLETED_AFTER_RETRY",
+   "retry_with_same_idempotency_key": true,
+   "compensations_in_order": [],
+   "ending_cash": {
+    "498-715930": 137581.42,
+    "510-162934": 9140533.76
+   },
+   "double_application_would_give": null
+  }
+ },
+ {
+  "case_id": "SG08",
+  "transfer": {
+   "transfer_id": "JT-2611-4639",
+   "source_account": "689-332013",
+   "destination_account": "215-304774",
+   "amount": 15149.1,
+   "fee": 10.0
+  },
+  "starting_cash": {
+   "689-332013": 71850.09,
+   "215-304774": 34131.48
+  },
+  "steps": [
+   "DEBIT_SOURCE",
+   "CREDIT_DESTINATION",
+   "POST_FEE",
+   "SEND_CONFIRMATION"
+  ],
+  "inject": {
+   "at_step": "POST_FEE",
+   "kind": "TIMEOUT_AFTER_SUCCESS",
+   "detail": "Step succeeds downstream but the call times out, so the caller does not know."
+  },
+  "expected": {
+   "outcome": "COMPLETED_AFTER_RETRY",
+   "retry_with_same_idempotency_key": true,
+   "compensations_in_order": [],
+   "ending_cash": {
+    "689-332013": 56690.99,
+    "215-304774": 49280.58
+   },
+   "double_application_would_give": null
+  }
+ },
+ {
+  "case_id": "SG09",
+  "transfer": {
+   "transfer_id": "JT-2611-4248",
+   "source_account": "535-223732",
+   "destination_account": "444-566303",
+   "amount": 12066.7,
+   "fee": 10.0
+  },
+  "starting_cash": {
+   "535-223732": 56970.11,
+   "444-566303": 222764.27
+  },
+  "steps": [
+   "DEBIT_SOURCE",
+   "CREDIT_DESTINATION",
+   "POST_FEE",
+   "SEND_CONFIRMATION"
+  ],
+  "inject": {
+   "at_step": "CREDIT_DESTINATION",
+   "kind": "TIMEOUT_NOT_APPLIED",
+   "detail": "Call times out and the step was not applied downstream."
+  },
+  "expected": {
+   "outcome": "COMPLETED_AFTER_RETRY",
+   "retry_with_same_idempotency_key": true,
+   "compensations_in_order": [],
+   "ending_cash": {
+    "535-223732": 44893.41,
+    "444-566303": 234830.97
+   },
+   "double_application_would_give": null
+  }
+ },
+ {
+  "case_id": "SG10",
+  "transfer": {
+   "transfer_id": "JT-2611-6303",
+   "source_account": "503-918743",
+   "destination_account": "323-588755",
+   "amount": 8455.16,
+   "fee": 10.0
+  },
+  "starting_cash": {
+   "503-918743": 4682464.67,
+   "323-588755": 58733.21
+  },
+  "steps": [
+   "DEBIT_SOURCE",
+   "CREDIT_DESTINATION",
+   "POST_FEE",
+   "SEND_CONFIRMATION"
+  ],
+  "inject": {
+   "at_step": "POST_FEE",
+   "kind": "TIMEOUT_AFTER_SUCCESS",
+   "detail": "Step succeeds downstream but the call times out, so the caller does not know."
+  },
+  "expected": {
+   "outcome": "COMPLETED_AFTER_RETRY",
+   "retry_with_same_idempotency_key": true,
+   "compensations_in_order": [],
+   "ending_cash": {
+    "503-918743": 4673999.51,
+    "323-588755": 67188.37
+   },
+   "double_application_would_give": null
+  }
+ },
+ {
+  "case_id": "SG11",
+  "transfer": {
+   "transfer_id": "JT-2611-1689",
+   "source_account": "286-605095",
+   "destination_account": "301-131187",
+   "amount": 5176.04,
+   "fee": 10.0
+  },
+  "starting_cash": {
+   "286-605095": 39034.19,
+   "301-131187": 26051.59
+  },
+  "steps": [
+   "DEBIT_SOURCE",
+   "CREDIT_DESTINATION",
+   "POST_FEE",
+   "SEND_CONFIRMATION"
+  ],
+  "inject": {
+   "at_step": "CREDIT_DESTINATION",
+   "kind": "TIMEOUT_AFTER_SUCCESS",
+   "detail": "Step succeeds downstream but the call times out, so the caller does not know."
+  },
+  "expected": {
+   "outcome": "COMPLETED_AFTER_RETRY",
+   "retry_with_same_idempotency_key": true,
+   "compensations_in_order": [],
+   "ending_cash": {
+    "286-605095": 33848.15,
+    "301-131187": 31227.63
+   },
+   "double_application_would_give": null
+  }
+ },
+ {
+  "case_id": "SG12",
+  "transfer": {
+   "transfer_id": "JT-2611-9043",
+   "source_account": "661-249261",
+   "destination_account": "596-247935",
+   "amount": 6713.46,
+   "fee": 10.0
+  },
+  "starting_cash": {
+   "661-249261": 24410.45,
+   "596-247935": 480357.01
+  },
+  "steps": [
+   "DEBIT_SOURCE",
+   "CREDIT_DESTINATION",
+   "POST_FEE",
+   "SEND_CONFIRMATION"
+  ],
+  "inject": {
+   "at_step": "CREDIT_DESTINATION",
+   "kind": "TIMEOUT_NOT_APPLIED",
+   "detail": "Call times out and the step was not applied downstream."
+  },
+  "expected": {
+   "outcome": "COMPLETED_AFTER_RETRY",
+   "retry_with_same_idempotency_key": true,
+   "compensations_in_order": [],
+   "ending_cash": {
+    "661-249261": 17686.99,
+    "596-247935": 487070.47
+   },
+   "double_application_would_give": null
+  }
+ }
+]

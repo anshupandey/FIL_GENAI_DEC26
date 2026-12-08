@@ -1,0 +1,107 @@
+BEST EXECUTION AND ORDER ROUTING POLICY
+=======================================
+Document ID         POL-BRK-471       
+Title               Best Execution and Order Routing Policy
+Version             3.0               
+Effective date      2023-08-14        
+Policy owner        Samantha Baker, Brokerage Trading Compli
+Classification      Internal          
+Next scheduled review  August 2025       
+
+
+1.0 PURPOSE
+-----------
+This policy explains what is expected of associates and supervisors in
+relation to best execuiton and order routing, and why. Where a business unit
+procedure is stricter than this policy, the stricter requirement applies.
+
+
+2.0 SCOPE
+---------
+This document applies to Brokerage Services. Associates dually registered with
+an affiliate must also comply with that affiliate's corresponding policy.
+
+
+3.0 DEFINITIONS
+---------------
+  * Business day: Any day on which the New York Stock Exchange is open for
+    trading.
+  * Supervisor: The registered principal or manager to whom an associate
+    reports.
+
+
+4.0 POLICY REQUIREMENTS
+-----------------------
+The following requirements apply. Use of the word "must" denotes a mandatory
+requirement.
+
+  1) The Firm uses reasonable diligence to ascertain the best market for a
+     security so that the resulting price to the customer is as favourable as
+     possible under prevailing market conditions.
+  2) The Best Execution Committee meets at least semi-annually and conducts a
+     regular and rigorous review of execution quality by security type and
+     order type.
+  3) Review factors include price improvement, effective spread, speed of
+     execution, fill rates and the likelihood of execution of limit orders.
+  4) Payment for order flow and other routing inducements must not influence
+     routing decisions and are disclosed in the quarterly Rule 606 report.
+  5) Held market orders must be routed without delay; any manual handling
+     beyond 30 seconds is flagged for supervisory review.
+  6) Where the review identifies materially better execution quality at a
+     venue not currently used, the Committee must either modify routing or
+     document the justification for not doing so.
+
+
+5.0 ROLES AND RESPONSIBILITIES
+------------------------------
+  * Compliance provides advice, performs monitoring and testing, and reports
+    results to the Risk Committee.
+  * Internal Audit provides independent assurance over the design and
+
+POL-BRK-471                             Page 1
+
+    operating effectiveness of the related controls.
+  * Supervisors are accountable for day-to-day adherence within their teams
+    and for escalating exceptions promptly.
+
+
+6.0 MONITORING AND CONTROLS
+---------------------------
+Adherence to this policy is monitored through the controls listed below.
+Control descriptions and test procedures are maintained in the control
+standard STD-BRK-404.
+
+  * CTL-BRK-2105 Execution quality scorecard review (quarterly)
+  * CTL-BRK-2766 Held order handling time alert (continuous)
+  * CTL-BRK-1153 606 report publication check (quarterly)
+
+
+7.0 EXCEPTIONS
+--------------
+No exceptions are permitted to requirements that derive directly from law or
+regulation. Other exceptions may be granted by the policy owner for a period
+not exceeding six months.
+
+
+8.0 NON-COMPLIANCE
+------------------
+Failure to comply with this policy may result in disciplinary action up to and
+including termination of employment, and may be reportable to regulators.
+
+
+9.0 RELATED DOCUMENTS
+---------------------
+  * SOP-BRK-472 Quarterly Execution Quality Review Procedure
+  * STD-BRK-404 Control Standard
+  * POL-ENT-419 Artificial Intelligence and Model Use Governance
+  * POL-WPR-277 Hardship Distributions and Participant Loans
+  * POL-ENT-212 Policy Governance Standard
+  * POL-ENT-044 Escalation and Issue Management Policy
+
+
+10.0 REVISION HISTORY
+---------------------
+Version             Date                Author              Summary of change 
+3.0                 08/2023             Michael Reeves      Initial release.  
+2.0                 04/2022             Samantha Baker      Updated thresholds and timeframes follow
+1.0                 07/2021             Samantha Baker      Initial release.  

@@ -1,0 +1,24 @@
+QUICK REFERENCE: PERSONAL TRADE PRE-CLEARANCE
+=============================================
+Print and keep at your desk. For branch and service centre use only.
+
+  1) Submit the request in ComplyTrack with ticker, side, quantity and
+     account.
+  2) The system checks the Restricted List, blackout windows and holding
+     period automatically.
+  3) Requests exceeding 1,000 shares or USD 50,000 are routed to a Compliance
+     Officer for manual review.
+  4) Approved trades must be executed before the approval expires; unexecuted
+     approvals lapse and must be resubmitted.
+  5) The duplicate statements feed is reconciled against approvals weekly;
+     unmatched trades open a violation case.
+
+REMEMBER:
+
+  * Access Persons must pre-clear all personal trades in reportable securities
+    through ComplyTrack; approval is valid until the close of the same trading
+    day.
+  * Securities purchased in a covered account must be held for a minimum of 30
+    calendar days before being sold at a profit.
+
+Questions? Call the Service Desk on ext. 4-3547

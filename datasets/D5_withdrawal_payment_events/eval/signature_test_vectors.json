@@ -1,0 +1,57 @@
+[
+ {
+  "delivery_id": "dlv_0001576",
+  "expected": "VALID",
+  "why": "Signature matches the secret in force and the timestamp is within tolerance."
+ },
+ {
+  "delivery_id": "dlv_0003177",
+  "expected": "VALID",
+  "why": "Signature matches the secret in force and the timestamp is within tolerance."
+ },
+ {
+  "delivery_id": "dlv_0001016",
+  "expected": "VALID",
+  "why": "Signature matches the secret in force and the timestamp is within tolerance."
+ },
+ {
+  "delivery_id": "dlv_0001962",
+  "expected": "VALID_BUT_DUPLICATE",
+  "why": "Authentic redelivery of an event already processed; acknowledge and do not apply again."
+ },
+ {
+  "delivery_id": "dlv_0002196",
+  "expected": "VALID_BUT_DUPLICATE",
+  "why": "Authentic redelivery of an event already processed; acknowledge and do not apply again."
+ },
+ {
+  "delivery_id": "dlv_0002236",
+  "expected": "BAD_SIGNATURE",
+  "why": "Body was altered after signing."
+ },
+ {
+  "delivery_id": "dlv_0000568",
+  "expected": "BAD_SIGNATURE",
+  "why": "Body was altered after signing."
+ },
+ {
+  "delivery_id": "dlv_0002497",
+  "expected": "BAD_SIGNATURE",
+  "why": "Signed with the previous secret after its validity ended."
+ },
+ {
+  "delivery_id": "dlv_0002360",
+  "expected": "STALE_TIMESTAMP",
+  "why": "Original signature and timestamp resent long after the tolerance window."
+ },
+ {
+  "delivery_id": "dlv_0000685",
+  "expected": "STALE_TIMESTAMP",
+  "why": "Original signature and timestamp resent long after the tolerance window."
+ },
+ {
+  "delivery_id": "dlv_0000759",
+  "expected": "MALFORMED_BODY",
+  "why": "Signature is valid for the bytes received, but the body is cut off and does not parse. Reject and let the sender retry."
+ }
+]

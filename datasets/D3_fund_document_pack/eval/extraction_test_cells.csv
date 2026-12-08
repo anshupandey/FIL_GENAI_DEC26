@@ -1,0 +1,175 @@
+cell_id,document,page,table,fund,share_class,row_label,column_label,expected_value
+X001,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Annual operating expenses,Halden Ridge Large Cap Growth Fund,A,management_fee,Class A,0.52
+X002,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Annual operating expenses,Halden Ridge Large Cap Growth Fund,A,other_expenses,Class A,0.21
+X003,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Annual operating expenses,Halden Ridge Large Cap Growth Fund,A,total_annual,Class A,0.98
+X004,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Annual operating expenses,Halden Ridge Large Cap Growth Fund,A,net_annual,Class A,0.98
+X005,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Expense example,Halden Ridge Large Cap Growth Fund,A,10 years,Class A,1711
+X006,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Annual operating expenses,Halden Ridge Large Cap Growth Fund,I,management_fee,Class I,0.52
+X007,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Annual operating expenses,Halden Ridge Large Cap Growth Fund,I,other_expenses,Class I,0.18
+X008,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Annual operating expenses,Halden Ridge Large Cap Growth Fund,I,total_annual,Class I,0.7
+X009,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Annual operating expenses,Halden Ridge Large Cap Growth Fund,I,net_annual,Class I,0.7
+X010,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Expense example,Halden Ridge Large Cap Growth Fund,I,10 years,Class I,873
+X011,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Annual operating expenses,Halden Ridge Large Cap Growth Fund,K,management_fee,Class K,0.52
+X012,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Annual operating expenses,Halden Ridge Large Cap Growth Fund,K,other_expenses,Class K,0.04
+X013,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Annual operating expenses,Halden Ridge Large Cap Growth Fund,K,total_annual,Class K,0.56
+X014,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Annual operating expenses,Halden Ridge Large Cap Growth Fund,K,net_annual,Class K,0.56
+X015,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,3,Expense example,Halden Ridge Large Cap Growth Fund,K,10 years,Class K,703
+X016,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,5,Financial highlights,Halden Ridge Large Cap Growth Fund,A,"Net asset value, end of period",2026,30.38
+X017,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,5,Financial highlights,Halden Ridge Large Cap Growth Fund,A,Total Return (B),2024,21.24
+X018,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,6,Financial highlights,Halden Ridge Large Cap Growth Fund,K,Net investment income (loss) (A),2023,0.1
+X019,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,5,Financial highlights,Halden Ridge Large Cap Growth Fund,A,Distributions from net realized gain,2022,-0.0
+X020,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,6,Financial highlights,Halden Ridge Large Cap Growth Fund,K,"Net assets, end of period (in millions)",2025,7278
+X021,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,2,Top holdings,Halden Ridge Large Cap Growth Fund,,Jordyne Co.,% of fund's net assets,3.7
+X022,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,2,Top holdings,Halden Ridge Large Cap Growth Fund,,Estmont Corp.,% of fund's net assets,2.1
+X023,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,2,Top holdings,Halden Ridge Large Cap Growth Fund,,"Galcor Holdings, Inc.",% of fund's net assets,2.2
+X024,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,4,Valuation inputs,Halden Ridge Large Cap Growth Fund,,Investments in Securities,Level 2,84554
+X025,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,4,Valuation inputs,Halden Ridge Large Cap Growth Fund,,Investments in Securities,Level 3,136308
+X026,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,34,Statements of Assets and Liabilities,Halden Ridge Large Cap Growth Fund,,Total assets,Large Cap Growth Fund,18393034
+X027,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,34,Statements of Assets and Liabilities,Halden Ridge Large Cap Growth Fund,,Class I - Shares outstanding,Large Cap Growth Fund,87695
+X028,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Annual operating expenses,Halden Ridge Disciplined Value Fund,A,management_fee,Class A,0.48
+X029,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Annual operating expenses,Halden Ridge Disciplined Value Fund,A,other_expenses,Class A,0.2
+X030,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Annual operating expenses,Halden Ridge Disciplined Value Fund,A,total_annual,Class A,0.93
+X031,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Annual operating expenses,Halden Ridge Disciplined Value Fund,A,net_annual,Class A,0.93
+X032,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Expense example,Halden Ridge Disciplined Value Fund,A,10 years,Class A,1656
+X033,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Annual operating expenses,Halden Ridge Disciplined Value Fund,I,management_fee,Class I,0.48
+X034,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Annual operating expenses,Halden Ridge Disciplined Value Fund,I,other_expenses,Class I,0.11
+X035,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Annual operating expenses,Halden Ridge Disciplined Value Fund,I,total_annual,Class I,0.59
+X036,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Annual operating expenses,Halden Ridge Disciplined Value Fund,I,net_annual,Class I,0.59
+X037,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Expense example,Halden Ridge Disciplined Value Fund,I,10 years,Class I,740
+X038,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Annual operating expenses,Halden Ridge Disciplined Value Fund,K,management_fee,Class K,0.48
+X039,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Annual operating expenses,Halden Ridge Disciplined Value Fund,K,other_expenses,Class K,0.03
+X040,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Annual operating expenses,Halden Ridge Disciplined Value Fund,K,total_annual,Class K,0.51
+X041,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Annual operating expenses,Halden Ridge Disciplined Value Fund,K,net_annual,Class K,0.51
+X042,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,6,Expense example,Halden Ridge Disciplined Value Fund,K,10 years,Class K,642
+X043,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,11,Financial highlights,Halden Ridge Disciplined Value Fund,A,"Net asset value, end of period",2026,23.52
+X044,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,11,Financial highlights,Halden Ridge Disciplined Value Fund,I,Total Return (B),2024,27.39
+X045,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,12,Financial highlights,Halden Ridge Disciplined Value Fund,K,Net investment income (loss) (A),2023,0.24
+X046,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,11,Financial highlights,Halden Ridge Disciplined Value Fund,I,Distributions from net realized gain,2022,-0.0
+X047,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,11,Financial highlights,Halden Ridge Disciplined Value Fund,A,"Net assets, end of period (in millions)",2025,1430
+X048,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,7,Top holdings,Halden Ridge Disciplined Value Fund,,"Torfield Technologies, Inc.",% of fund's net assets,2.2
+X049,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,7,Top holdings,Halden Ridge Disciplined Value Fund,,Halfield Co.,% of fund's net assets,2.5
+X050,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,7,Top holdings,Halden Ridge Disciplined Value Fund,,"Kellux Therapeutics, Inc.",% of fund's net assets,2.4
+X051,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,10,Valuation inputs,Halden Ridge Disciplined Value Fund,,Investments in Securities,Level 2,10004
+X052,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,10,Valuation inputs,Halden Ridge Disciplined Value Fund,,Investments in Securities,Level 3,17544
+X053,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,34,Statements of Assets and Liabilities,Halden Ridge Disciplined Value Fund,,Total assets,Disciplined Value Fund,7302911
+X054,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,34,Statements of Assets and Liabilities,Halden Ridge Disciplined Value Fund,,Class I - Shares outstanding,Disciplined Value Fund,142133
+X055,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Annual operating expenses,Halden Ridge International Opportunities Fund,A,management_fee,Class A,0.66
+X056,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Annual operating expenses,Halden Ridge International Opportunities Fund,A,other_expenses,Class A,0.24
+X057,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Annual operating expenses,Halden Ridge International Opportunities Fund,A,total_annual,Class A,1.15
+X058,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Annual operating expenses,Halden Ridge International Opportunities Fund,A,net_annual,Class A,1.1
+X059,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Expense example,Halden Ridge International Opportunities Fund,A,10 years,Class A,1894
+X060,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Annual operating expenses,Halden Ridge International Opportunities Fund,I,management_fee,Class I,0.66
+X061,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Annual operating expenses,Halden Ridge International Opportunities Fund,I,other_expenses,Class I,0.16
+X062,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Annual operating expenses,Halden Ridge International Opportunities Fund,I,total_annual,Class I,0.82
+X063,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Annual operating expenses,Halden Ridge International Opportunities Fund,I,net_annual,Class I,0.77
+X064,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Expense example,Halden Ridge International Opportunities Fund,I,10 years,Class I,1012
+X065,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Annual operating expenses,Halden Ridge International Opportunities Fund,K,management_fee,Class K,0.66
+X066,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Annual operating expenses,Halden Ridge International Opportunities Fund,K,other_expenses,Class K,0.07
+X067,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Annual operating expenses,Halden Ridge International Opportunities Fund,K,total_annual,Class K,0.73
+X068,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Annual operating expenses,Halden Ridge International Opportunities Fund,K,net_annual,Class K,0.65
+X069,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,9,Expense example,Halden Ridge International Opportunities Fund,K,10 years,Class K,901
+X070,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,17,Financial highlights,Halden Ridge International Opportunities Fund,A,"Net asset value, end of period",2026,35.45
+X071,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,17,Financial highlights,Halden Ridge International Opportunities Fund,A,Total Return (B),2024,28.92
+X072,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,18,Financial highlights,Halden Ridge International Opportunities Fund,K,Net investment income (loss) (A),2023,0.2
+X073,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,17,Financial highlights,Halden Ridge International Opportunities Fund,I,Distributions from net realized gain,2022,-0.0
+X074,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,17,Financial highlights,Halden Ridge International Opportunities Fund,I,"Net assets, end of period (in millions)",2025,1842
+X075,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,13,Top holdings,Halden Ridge International Opportunities Fund,,Rosdyne AG,% of fund's net assets,2.1
+X076,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,13,Top holdings,Halden Ridge International Opportunities Fund,,Fengen Ltd.,% of fund's net assets,2.5
+X077,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,13,Top holdings,Halden Ridge International Opportunities Fund,,Kelnova plc,% of fund's net assets,13.5
+X078,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,16,Valuation inputs,Halden Ridge International Opportunities Fund,,Investments in Securities,Level 2,847892
+X079,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,16,Valuation inputs,Halden Ridge International Opportunities Fund,,Investments in Securities,Level 3,17226
+X080,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,34,Statements of Assets and Liabilities,Halden Ridge International Opportunities Fund,,Total assets,International Opportunities Fund,5798393
+X081,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,34,Statements of Assets and Liabilities,Halden Ridge International Opportunities Fund,,Class I - Shares outstanding,International Opportunities Fund,58735
+X082,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Annual operating expenses,Halden Ridge Core Bond Fund,A,management_fee,Class A,0.35
+X083,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Annual operating expenses,Halden Ridge Core Bond Fund,A,other_expenses,Class A,0.2
+X084,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Annual operating expenses,Halden Ridge Core Bond Fund,A,total_annual,Class A,0.8
+X085,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Annual operating expenses,Halden Ridge Core Bond Fund,A,net_annual,Class A,0.8
+X086,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Expense example,Halden Ridge Core Bond Fund,A,10 years,Class A,1353
+X087,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Annual operating expenses,Halden Ridge Core Bond Fund,I,management_fee,Class I,0.35
+X088,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Annual operating expenses,Halden Ridge Core Bond Fund,I,other_expenses,Class I,0.1
+X089,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Annual operating expenses,Halden Ridge Core Bond Fund,I,total_annual,Class I,0.45
+X090,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Annual operating expenses,Halden Ridge Core Bond Fund,I,net_annual,Class I,0.45
+X091,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Expense example,Halden Ridge Core Bond Fund,I,10 years,Class I,568
+X092,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Annual operating expenses,Halden Ridge Core Bond Fund,K,management_fee,Class K,0.35
+X093,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Annual operating expenses,Halden Ridge Core Bond Fund,K,other_expenses,Class K,0.05
+X094,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Annual operating expenses,Halden Ridge Core Bond Fund,K,total_annual,Class K,0.4
+X095,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Annual operating expenses,Halden Ridge Core Bond Fund,K,net_annual,Class K,0.4
+X096,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,13,Expense example,Halden Ridge Core Bond Fund,K,10 years,Class K,506
+X097,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,22,Financial highlights,Halden Ridge Core Bond Fund,I,"Net asset value, end of period",2026,8.67
+X098,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,23,Financial highlights,Halden Ridge Core Bond Fund,K,Total Return (B),2024,3.18
+X099,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,23,Financial highlights,Halden Ridge Core Bond Fund,K,Net investment income (loss) (A),2023,0.35
+X100,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,22,Financial highlights,Halden Ridge Core Bond Fund,I,Distributions from net realized gain,2022,0.0
+X101,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,23,Financial highlights,Halden Ridge Core Bond Fund,K,"Net assets, end of period (in millions)",2025,5118
+X102,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,19,Top holdings,Halden Ridge Core Bond Fund,,U.S. Treasury Notes 4% 5/30/2027,% of fund's net assets,3.1
+X103,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,19,Top holdings,Halden Ridge Core Bond Fund,,Fannie Mae 3.5% 12/1/2045,% of fund's net assets,4.0
+X104,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,19,Top holdings,Halden Ridge Core Bond Fund,,U.S. Treasury Notes 4% 7/15/2031,% of fund's net assets,5.4
+X105,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,21,Valuation inputs,Halden Ridge Core Bond Fund,,Investments in Securities,Level 2,12135145
+X106,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,21,Valuation inputs,Halden Ridge Core Bond Fund,,Investments in Securities,Level 3,55660
+X107,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,34,Statements of Assets and Liabilities,Halden Ridge Core Bond Fund,,Total assets,Core Bond Fund,12323094
+X108,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,34,Statements of Assets and Liabilities,Halden Ridge Core Bond Fund,,Class I - Shares outstanding,Core Bond Fund,481430
+X109,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Annual operating expenses,Halden Ridge Small Company Fund,A,management_fee,Class A,0.71
+X110,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Annual operating expenses,Halden Ridge Small Company Fund,A,other_expenses,Class A,0.25
+X111,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Annual operating expenses,Halden Ridge Small Company Fund,A,total_annual,Class A,1.21
+X112,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Annual operating expenses,Halden Ridge Small Company Fund,A,net_annual,Class A,1.14
+X113,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Expense example,Halden Ridge Small Company Fund,A,10 years,Class A,1957
+X114,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Annual operating expenses,Halden Ridge Small Company Fund,I,management_fee,Class I,0.71
+X115,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Annual operating expenses,Halden Ridge Small Company Fund,I,other_expenses,Class I,0.18
+X116,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Annual operating expenses,Halden Ridge Small Company Fund,I,total_annual,Class I,0.89
+X117,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Annual operating expenses,Halden Ridge Small Company Fund,I,net_annual,Class I,0.83
+X118,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Expense example,Halden Ridge Small Company Fund,I,10 years,Class I,1094
+X119,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Annual operating expenses,Halden Ridge Small Company Fund,K,management_fee,Class K,0.71
+X120,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Annual operating expenses,Halden Ridge Small Company Fund,K,other_expenses,Class K,0.05
+X121,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Annual operating expenses,Halden Ridge Small Company Fund,K,total_annual,Class K,0.76
+X122,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Annual operating expenses,Halden Ridge Small Company Fund,K,net_annual,Class K,0.72
+X123,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,16,Expense example,Halden Ridge Small Company Fund,K,10 years,Class K,941
+X124,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,28,Financial highlights,Halden Ridge Small Company Fund,A,"Net asset value, end of period",2026,43.95
+X125,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,28,Financial highlights,Halden Ridge Small Company Fund,I,Total Return (B),2024,26.4
+X126,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,28,Financial highlights,Halden Ridge Small Company Fund,I,Net investment income (loss) (A),2023,0.1
+X127,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,29,Financial highlights,Halden Ridge Small Company Fund,K,Distributions from net realized gain,2022,-0.0
+X128,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,28,Financial highlights,Halden Ridge Small Company Fund,I,"Net assets, end of period (in millions)",2025,984
+X129,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,24,Top holdings,Halden Ridge Small Company Fund,,"Belstone Holdings, Inc.",% of fund's net assets,2.8
+X130,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,24,Top holdings,Halden Ridge Small Company Fund,,"Xanion Holdings, Inc.",% of fund's net assets,2.2
+X131,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,24,Top holdings,Halden Ridge Small Company Fund,,"Kelpath Group, Inc.",% of fund's net assets,3.1
+X132,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,27,Valuation inputs,Halden Ridge Small Company Fund,,Investments in Securities,Level 2,34430
+X133,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,27,Valuation inputs,Halden Ridge Small Company Fund,,Investments in Securities,Level 3,13366
+X134,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,34,Statements of Assets and Liabilities,Halden Ridge Small Company Fund,,Total assets,Small Company Fund,3289066
+X135,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,34,Statements of Assets and Liabilities,Halden Ridge Small Company Fund,,Class I - Shares outstanding,Small Company Fund,47801
+X136,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Annual operating expenses,Halden Ridge Horizon Target 2045 Fund,A,management_fee,Class A,0.0
+X137,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Annual operating expenses,Halden Ridge Horizon Target 2045 Fund,A,other_expenses,Class A,0.17
+X138,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Annual operating expenses,Halden Ridge Horizon Target 2045 Fund,A,total_annual,Class A,0.98
+X139,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Annual operating expenses,Halden Ridge Horizon Target 2045 Fund,A,net_annual,Class A,0.98
+X140,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Expense example,Halden Ridge Horizon Target 2045 Fund,A,10 years,Class A,1711
+X141,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Annual operating expenses,Halden Ridge Horizon Target 2045 Fund,I,management_fee,Class I,0.0
+X142,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Annual operating expenses,Halden Ridge Horizon Target 2045 Fund,I,other_expenses,Class I,0.19
+X143,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Annual operating expenses,Halden Ridge Horizon Target 2045 Fund,I,total_annual,Class I,0.75
+X144,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Annual operating expenses,Halden Ridge Horizon Target 2045 Fund,I,net_annual,Class I,0.75
+X145,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Expense example,Halden Ridge Horizon Target 2045 Fund,I,10 years,Class I,933
+X146,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Annual operating expenses,Halden Ridge Horizon Target 2045 Fund,K,management_fee,Class K,0.0
+X147,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Annual operating expenses,Halden Ridge Horizon Target 2045 Fund,K,other_expenses,Class K,0.03
+X148,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Annual operating expenses,Halden Ridge Horizon Target 2045 Fund,K,total_annual,Class K,0.59
+X149,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Annual operating expenses,Halden Ridge Horizon Target 2045 Fund,K,net_annual,Class K,0.59
+X150,Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf,19,Expense example,Halden Ridge Horizon Target 2045 Fund,K,10 years,Class K,740
+X151,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,33,Financial highlights,Halden Ridge Horizon Target 2045 Fund,K,"Net asset value, end of period",2026,53.27
+X152,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,33,Financial highlights,Halden Ridge Horizon Target 2045 Fund,K,Total Return (B),2024,15.83
+X153,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,32,Financial highlights,Halden Ridge Horizon Target 2045 Fund,A,Net investment income (loss) (A),2023,0.3
+X154,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,32,Financial highlights,Halden Ridge Horizon Target 2045 Fund,A,Distributions from net realized gain,2022,-0.0
+X155,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,32,Financial highlights,Halden Ridge Horizon Target 2045 Fund,A,"Net assets, end of period (in millions)",2025,1973
+X156,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,30,Top holdings,Halden Ridge Horizon Target 2045 Fund,,Halden Ridge Large Cap Growth Fund - Class K,% of fund's net assets,34.2
+X157,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,30,Top holdings,Halden Ridge Horizon Target 2045 Fund,,Halden Ridge Small Company Fund - Class K,% of fund's net assets,7.8
+X158,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,30,Top holdings,Halden Ridge Horizon Target 2045 Fund,,Halden Ridge Disciplined Value Fund - Class K,% of fund's net assets,21.6
+X159,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,31,Valuation inputs,Halden Ridge Horizon Target 2045 Fund,,Investments in Securities,Level 2,38003
+X160,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,31,Valuation inputs,Halden Ridge Horizon Target 2045 Fund,,Investments in Securities,Level 3,0
+X161,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,34,Statements of Assets and Liabilities,Halden Ridge Horizon Target 2045 Fund,,Total assets,Horizon Target 2045 Fund,9871607
+X162,Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf,34,Statements of Assets and Liabilities,Halden Ridge Horizon Target 2045 Fund,,Class I - Shares outstanding,Horizon Target 2045 Fund,46492
+X163,Client_Statements_Q3_2026_scanned.pdf,,Holdings,530-438553,,HRDVAX,Ending market value,19138.15
+X164,Client_Statements_Q3_2026_scanned.pdf,,Holdings,530-438553,,HRLCAX,Ending market value,99127.93
+X165,Client_Statements_Q3_2026_scanned.pdf,,Holdings,530-438553,,AREX,Ending market value,1826.25
+X166,Client_Statements_Q3_2026_scanned.pdf,,Account summary,530-438553,,Ending account value,,248792.24
+X167,Client_Statements_Q3_2026_scanned.pdf,,Holdings,452-905342,,HRINKX,Ending market value,105821.19
+X168,Client_Statements_Q3_2026_scanned.pdf,,Holdings,452-905342,,HRT4KX,Ending market value,115280.86
+X169,Client_Statements_Q3_2026_scanned.pdf,,Holdings,452-905342,,HRLCKX,Ending market value,68370.47
+X170,Client_Statements_Q3_2026_scanned.pdf,,Account summary,452-905342,,Ending account value,,339363.84
+X171,Client_Statements_Q3_2026_scanned.pdf,,Holdings,240-996738,,HRDVAX,Ending market value,25576.4
+X172,Client_Statements_Q3_2026_scanned.pdf,,Holdings,240-996738,,HRLCIX,Ending market value,173089.13
+X173,Client_Statements_Q3_2026_scanned.pdf,,Holdings,240-996738,,HRSCIX,Ending market value,116039.86
+X174,Client_Statements_Q3_2026_scanned.pdf,,Account summary,240-996738,,Ending account value,,333328.51

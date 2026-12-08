@@ -1,0 +1,33 @@
+From: Compliance Communications
+To: All Enterprise Compliance Associates
+Date: Thu, 07 Aug 2025 09:15
+Subject: Policy update - Customer Complaint Handling and Regulatory Reporting
+(POL-ENT-220)
+
+Team -
+
+An updated version of POL-ENT-220 takes effect on 01 September 2025. Please
+read the summary below and make sure your team's desk aids are updated. The
+previous version is withdrawn from that date.
+
+Previously: "Any written grievance from a customer or a person authorised to
+act for the customer is a complaint and must be logged in CaseWorks within two
+business day(s) of receipt, regardless of perceived merit."
+
+Now reads: "Any written grievance from a customer or a person authorised to
+act for the customer is a complaint and must be logged in CaseWorks within one
+business day(s) of receipt, regardless of perceived merit."
+
+Previously: "An acknowledgement is sent within five business days and a
+substantive response within 30 calendar days."
+
+Now reads: "An acknowledgement is sent within five business days and a
+substantive response within 20 calendar days."
+
+No other substantive changes were made. Training content will be refreshed in
+the next quarterly release.
+
+Questions to the policy owner, Emma White (Client Relations and Compliance).
+
+Regards,
+Compliance Communications

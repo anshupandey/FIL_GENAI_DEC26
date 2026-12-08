@@ -1,0 +1,96 @@
+{
+ "as_of_date": "2026-11-27",
+ "id_formats": {
+  "account_id": "^\\d{3}-\\d{6}$",
+  "client_id": "^C\\d{7}$",
+  "trade_id": "^T\\d{12}$",
+  "case_id": "^CS-\\d{4}-\\d{6}$"
+ },
+ "tools": [
+  {
+   "name": "get_client",
+   "arguments": "client_id",
+   "kind": "read"
+  },
+  {
+   "name": "search_clients",
+   "arguments": "last_name, first_name?, date_of_birth?, ssn_last4?",
+   "kind": "read"
+  },
+  {
+   "name": "get_account",
+   "arguments": "account_id",
+   "kind": "read"
+  },
+  {
+   "name": "get_accounts",
+   "arguments": "client_id",
+   "kind": "read"
+  },
+  {
+   "name": "get_positions",
+   "arguments": "account_id",
+   "kind": "read"
+  },
+  {
+   "name": "get_latest_prices",
+   "arguments": "security_ids[]",
+   "kind": "read"
+  },
+  {
+   "name": "get_trades",
+   "arguments": "account_id, from?, to?, status?",
+   "kind": "read"
+  },
+  {
+   "name": "get_trade",
+   "arguments": "trade_id",
+   "kind": "read"
+  },
+  {
+   "name": "find_correcting_trade",
+   "arguments": "trade_id",
+   "kind": "read"
+  },
+  {
+   "name": "get_margin_calls",
+   "arguments": "account_id, status?",
+   "kind": "read"
+  },
+  {
+   "name": "get_transfers",
+   "arguments": "account_id",
+   "kind": "read"
+  },
+  {
+   "name": "get_cases",
+   "arguments": "client_id, status?",
+   "kind": "read"
+  },
+  {
+   "name": "get_case",
+   "arguments": "case_id",
+   "kind": "read"
+  },
+  {
+   "name": "get_case_notes",
+   "arguments": "case_id",
+   "kind": "read"
+  },
+  {
+   "name": "add_case_note",
+   "arguments": "case_id, note_text",
+   "kind": "write"
+  },
+  {
+   "name": "update_case_status",
+   "arguments": "case_id, status in {Open, Pending Client, Escalated, Closed}",
+   "kind": "write"
+  },
+  {
+   "name": "place_restriction",
+   "arguments": "account_id, restriction_code in {R07,R14,R22,R31}",
+   "kind": "write"
+  }
+ ]
+}

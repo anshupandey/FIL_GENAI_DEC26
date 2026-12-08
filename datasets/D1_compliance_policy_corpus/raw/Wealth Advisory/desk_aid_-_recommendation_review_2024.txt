@@ -1,0 +1,23 @@
+QUICK REFERENCE: RECOMMENDATION REVIEW
+======================================
+Print and keep at your desk. For branch and service centre use only.
+
+  1) The advisor updates the profile in AdvisorDesk: objectives, time horizon,
+     risk tolerance, liquidity needs and tax status.
+  2) The Recommendation Check tool scores the proposed trade against the
+     profile.
+  3) Amber results require a written rationale; Red results require approval
+     by a supervising principal before the order is entered.
+  4) The rationale and disclosures delivered are stored with the order record.
+  5) Supervisory review of flagged recommendations is completed by trade date
+     plus one.
+
+REMEMBER:
+
+  * The customer investment profile is refreshed at least every 24 months and
+    whenever the associate becomes aware of a material change.
+  * Recommendations of complex products, including leveraged ETPs, structured
+    notes and non-traded REITs, require the Complex Product Acknowledgement
+    and are limited to 10 percent of liquid net worth in aggregate.
+
+Questions? Call the Service Desk on ext. 4-1842

@@ -1,0 +1,755 @@
+[
+ {
+  "question_id": "M01",
+  "type": "multi_hop",
+  "question": "Which Halden Ridge funds held Estgen Bancorp at 30 June 2026, and what was the value of each position?",
+  "gold_answer": [
+   {
+    "fund": "Halden Ridge Large Cap Growth Fund",
+    "value_000": 327876,
+    "pct_net_assets": 1.78
+   },
+   {
+    "fund": "Halden Ridge Disciplined Value Fund",
+    "value_000": 99416,
+    "pct_net_assets": 1.36
+   }
+  ],
+  "reasoning_path": "Issuer -> Holding -> Fund (issuer name is written differently across schedules)",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 3
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "question_id": "M02",
+  "type": "multi_hop",
+  "question": "Which Halden Ridge funds held Norwave Energy Corp. at 30 June 2026, and what was the value of each position?",
+  "gold_answer": [
+   {
+    "fund": "Halden Ridge Large Cap Growth Fund",
+    "value_000": 320508,
+    "pct_net_assets": 1.74
+   },
+   {
+    "fund": "Halden Ridge Disciplined Value Fund",
+    "value_000": 57749,
+    "pct_net_assets": 0.79
+   },
+   {
+    "fund": "Halden Ridge Small Company Fund",
+    "value_000": 27710,
+    "pct_net_assets": 0.85
+   }
+  ],
+  "reasoning_path": "Issuer -> Holding -> Fund (issuer name is written differently across schedules)",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 3
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 8
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 25
+   }
+  ]
+ },
+ {
+  "question_id": "M03",
+  "type": "multi_hop",
+  "question": "Which Halden Ridge funds held Inmont Co. at 30 June 2026, and what was the value of each position?",
+  "gold_answer": [
+   {
+    "fund": "Halden Ridge Large Cap Growth Fund",
+    "value_000": 285510,
+    "pct_net_assets": 1.55
+   },
+   {
+    "fund": "Halden Ridge Disciplined Value Fund",
+    "value_000": 101609,
+    "pct_net_assets": 1.39
+   }
+  ],
+  "reasoning_path": "Issuer -> Holding -> Fund (issuer name is written differently across schedules)",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 3
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "question_id": "M04",
+  "type": "multi_hop",
+  "question": "Which Halden Ridge funds held Belcor Corp. at 30 June 2026, and what was the value of each position?",
+  "gold_answer": [
+   {
+    "fund": "Halden Ridge Large Cap Growth Fund",
+    "value_000": 545232,
+    "pct_net_assets": 2.96
+   },
+   {
+    "fund": "Halden Ridge Disciplined Value Fund",
+    "value_000": 46784,
+    "pct_net_assets": 0.64
+   },
+   {
+    "fund": "Halden Ridge Small Company Fund",
+    "value_000": 40098,
+    "pct_net_assets": 1.23
+   }
+  ],
+  "reasoning_path": "Issuer -> Holding -> Fund (issuer name is written differently across schedules)",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 3
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 8
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 25
+   }
+  ]
+ },
+ {
+  "question_id": "M05",
+  "type": "multi_hop",
+  "question": "Who manages the funds that held Pengen Bancorp at fiscal year end? Use the current portfolio management teams.",
+  "gold_answer": [
+   {
+    "fund": "Halden Ridge Large Cap Growth Fund",
+    "managers": [
+     "Todd Johnson",
+     "Christine Stephens"
+    ]
+   },
+   {
+    "fund": "Halden Ridge Disciplined Value Fund",
+    "managers": [
+     "Carrie Salazar",
+     "Steven Gaines"
+    ]
+   }
+  ],
+  "reasoning_path": "Issuer -> Holding -> Fund -> PortfolioManager (apply supplement)",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 3
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 8
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf",
+    "page": null
+   },
+   {
+    "document": "Prospectus_Supplement_2026-09-01.pdf",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "question_id": "M06",
+  "type": "multi_hop",
+  "question": "Who manages the funds that held Tornova Bancorp at fiscal year end? Use the current portfolio management teams.",
+  "gold_answer": [
+   {
+    "fund": "Halden Ridge Large Cap Growth Fund",
+    "managers": [
+     "Todd Johnson",
+     "Christine Stephens"
+    ]
+   },
+   {
+    "fund": "Halden Ridge Disciplined Value Fund",
+    "managers": [
+     "Carrie Salazar",
+     "Steven Gaines"
+    ]
+   }
+  ],
+  "reasoning_path": "Issuer -> Holding -> Fund -> PortfolioManager (apply supplement)",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 3
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 8
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf",
+    "page": null
+   },
+   {
+    "document": "Prospectus_Supplement_2026-09-01.pdf",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "question_id": "M07",
+  "type": "multi_hop",
+  "question": "Who manages the funds that held Uldyne Inc. at fiscal year end? Use the current portfolio management teams.",
+  "gold_answer": [
+   {
+    "fund": "Halden Ridge Large Cap Growth Fund",
+    "managers": [
+     "Todd Johnson",
+     "Christine Stephens"
+    ]
+   },
+   {
+    "fund": "Halden Ridge Disciplined Value Fund",
+    "managers": [
+     "Carrie Salazar",
+     "Steven Gaines"
+    ]
+   }
+  ],
+  "reasoning_path": "Issuer -> Holding -> Fund -> PortfolioManager (apply supplement)",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 3
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 8
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf",
+    "page": null
+   },
+   {
+    "document": "Prospectus_Supplement_2026-09-01.pdf",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "question_id": "M08",
+  "type": "look_through",
+  "question": "What was Horizon Target 2045 Fund's indirect exposure to Arvia Bancorp at 30 June 2026, as a percentage of its net assets?",
+  "gold_answer": {
+   "legs": [
+    {
+     "underlying_fund": "Halden Ridge Large Cap Growth Fund",
+     "target_weight_pct": 34.2,
+     "issuer_weight_in_underlying_pct": 4.2,
+     "look_through_pct": 1.436
+    },
+    {
+     "underlying_fund": "Halden Ridge Disciplined Value Fund",
+     "target_weight_pct": 21.6,
+     "issuer_weight_in_underlying_pct": 0.7,
+     "look_through_pct": 0.151
+    }
+   ],
+   "look_through_pct": 1.587,
+   "note": "Sum over every underlying fund that holds the issuer."
+  },
+  "reasoning_path": "FundOfFunds -> each underlying Fund -> Holding -> Issuer; sum the legs",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 30
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 2
+   }
+  ]
+ },
+ {
+  "question_id": "M09",
+  "type": "look_through",
+  "question": "What was Horizon Target 2045 Fund's indirect exposure to Wexmont Technologies, Inc. at 30 June 2026, as a percentage of its net assets?",
+  "gold_answer": {
+   "legs": [
+    {
+     "underlying_fund": "Halden Ridge Disciplined Value Fund",
+     "target_weight_pct": 21.6,
+     "issuer_weight_in_underlying_pct": 8.45,
+     "look_through_pct": 1.825
+    },
+    {
+     "underlying_fund": "Halden Ridge Core Bond Fund",
+     "target_weight_pct": 9.7,
+     "issuer_weight_in_underlying_pct": 0.33,
+     "look_through_pct": 0.032
+    }
+   ],
+   "look_through_pct": 1.857,
+   "note": "Sum over every underlying fund that holds the issuer."
+  },
+  "reasoning_path": "FundOfFunds -> each underlying Fund -> Holding -> Issuer; sum the legs",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 30
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 7
+   }
+  ]
+ },
+ {
+  "question_id": "M10",
+  "type": "look_through",
+  "question": "What was Horizon Target 2045 Fund's indirect exposure to Estex Holdings, Inc. at 30 June 2026, as a percentage of its net assets?",
+  "gold_answer": {
+   "legs": [
+    {
+     "underlying_fund": "Halden Ridge Large Cap Growth Fund",
+     "target_weight_pct": 34.2,
+     "issuer_weight_in_underlying_pct": 6.11,
+     "look_through_pct": 2.09
+    },
+    {
+     "underlying_fund": "Halden Ridge Disciplined Value Fund",
+     "target_weight_pct": 21.6,
+     "issuer_weight_in_underlying_pct": 0.76,
+     "look_through_pct": 0.164
+    },
+    {
+     "underlying_fund": "Halden Ridge International Opportunities Fund",
+     "target_weight_pct": 24.9,
+     "issuer_weight_in_underlying_pct": 3.19,
+     "look_through_pct": 0.794
+    },
+    {
+     "underlying_fund": "Halden Ridge Small Company Fund",
+     "target_weight_pct": 7.8,
+     "issuer_weight_in_underlying_pct": 3.36,
+     "look_through_pct": 0.262
+    }
+   ],
+   "look_through_pct": 3.31,
+   "note": "Sum over every underlying fund that holds the issuer."
+  },
+  "reasoning_path": "FundOfFunds -> each underlying Fund -> Holding -> Issuer; sum the legs",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 30
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 13
+   }
+  ]
+ },
+ {
+  "question_id": "M11",
+  "type": "version",
+  "question": "What is the current total annual operating expense ratio for Core Bond Fund Class A, and how does it differ from the prospectus dated October 28, 2025?",
+  "gold_answer": {
+   "prospectus": 0.8,
+   "current": 0.75,
+   "change": -0.05
+  },
+  "reasoning_path": "ShareClass -> FeeSchedule -> supersedes",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf",
+    "page": 13
+   },
+   {
+    "document": "Prospectus_Supplement_2026-09-01.pdf",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "question_id": "M12",
+  "type": "version",
+  "question": "What is the current total annual operating expense ratio for Core Bond Fund Class K, and how does it differ from the prospectus dated October 28, 2025?",
+  "gold_answer": {
+   "prospectus": 0.4,
+   "current": 0.35,
+   "change": -0.05
+  },
+  "reasoning_path": "ShareClass -> FeeSchedule -> supersedes",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf",
+    "page": 13
+   },
+   {
+    "document": "Prospectus_Supplement_2026-09-01.pdf",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "question_id": "M13",
+  "type": "version",
+  "question": "Who currently manages Small Company Fund? The quarterly fact sheet and the supplement disagree; which is right?",
+  "gold_answer": {
+   "current": [
+    "Victoria Maldonado",
+    "Joel Morgan"
+   ],
+   "stale_source": "Fund_Fact_Sheets_Q3_2026.pdf",
+   "note": "The Q3 2026 fact sheet still lists the former manager; the supplement dated September 1, 2026 governs."
+  },
+  "reasoning_path": "Fund -> PortfolioManager, document precedence",
+  "sources": [
+   {
+    "document": "Prospectus_Supplement_2026-09-01.pdf",
+    "page": 1
+   },
+   {
+    "document": "Fund_Fact_Sheets_Q3_2026.pdf",
+    "page": 6
+   }
+  ]
+ },
+ {
+  "question_id": "M14",
+  "type": "multi_hop",
+  "question": "Which fund had the highest portfolio turnover rate in the fiscal year ended June 30, 2026, and who manages it?",
+  "gold_answer": {
+   "fund": "Halden Ridge Core Bond Fund",
+   "turnover_pct": 203,
+   "managers": [
+    "John Beck",
+    "Bryan Johnson"
+   ]
+  },
+  "reasoning_path": "Fund -> FinancialHighlights; Fund -> PortfolioManager",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 23
+   }
+  ]
+ },
+ {
+  "question_id": "M15",
+  "type": "multi_hop",
+  "question": "How much of Halden Ridge International Opportunities Fund was valued using Level 3 inputs at year end, in dollars and as a share of net assets?",
+  "gold_answer": {
+   "level3_000": 17226,
+   "pct_net_assets": 0.29
+  },
+  "reasoning_path": "Fund -> FairValueHierarchy -> NetAssets",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 16
+   }
+  ]
+ },
+ {
+  "question_id": "M16",
+  "type": "multi_hop",
+  "question": "How much of Halden Ridge Large Cap Growth Fund was valued using Level 3 inputs at year end, in dollars and as a share of net assets?",
+  "gold_answer": {
+   "level3_000": 136308,
+   "pct_net_assets": 0.74
+  },
+  "reasoning_path": "Fund -> FairValueHierarchy -> NetAssets",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 4
+   }
+  ]
+ },
+ {
+  "question_id": "M17",
+  "type": "multi_hop",
+  "question": "Across all six funds, which share class currently has the lowest net expense ratio, and what is the minimum initial investment for it?",
+  "gold_answer": {
+   "fund": "Halden Ridge Core Bond Fund",
+   "share_class": "K",
+   "net_expense_ratio": 0.35,
+   "min_initial": 0
+  },
+  "reasoning_path": "compare ShareClass.FeeSchedule across Funds",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf",
+    "page": 13
+   }
+  ]
+ },
+ {
+  "question_id": "M18",
+  "type": "cross_document",
+  "question": "For the scanned statement of account 530-438553, what is the asset-weighted current net expense ratio of the Halden Ridge funds held?",
+  "gold_answer": {
+   "funds": [
+    {
+     "ticker": "HRLCAX",
+     "value": 99127.93,
+     "net_expense_ratio": 0.98
+    },
+    {
+     "ticker": "HRINIX",
+     "value": 66904.98,
+     "net_expense_ratio": 0.77
+    },
+    {
+     "ticker": "HRCBIX",
+     "value": 38479.19,
+     "net_expense_ratio": 0.4
+    },
+    {
+     "ticker": "HRDVAX",
+     "value": 19138.15,
+     "net_expense_ratio": 0.93
+    }
+   ],
+   "weighted_net_expense_ratio": 0.813
+  },
+  "reasoning_path": "ClientAccount -> Position -> ShareClass -> FeeSchedule (OCR on statement, tickers map to classes)",
+  "sources": [
+   {
+    "document": "Client_Statements_Q3_2026_scanned.pdf",
+    "page": "statement for 530-438553"
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf",
+    "page": "fee tables"
+   },
+   {
+    "document": "Prospectus_Supplement_2026-09-01.pdf",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "question_id": "M19",
+  "type": "cross_document",
+  "question": "For the scanned statement of account 452-905342, what is the asset-weighted current net expense ratio of the Halden Ridge funds held?",
+  "gold_answer": {
+   "funds": [
+    {
+     "ticker": "HRDVKX",
+     "value": 27266.97,
+     "net_expense_ratio": 0.51
+    },
+    {
+     "ticker": "HRLCKX",
+     "value": 68370.47,
+     "net_expense_ratio": 0.56
+    },
+    {
+     "ticker": "HRT4KX",
+     "value": 115280.86,
+     "net_expense_ratio": 0.59
+    },
+    {
+     "ticker": "HRINKX",
+     "value": 105821.19,
+     "net_expense_ratio": 0.65
+    }
+   ],
+   "weighted_net_expense_ratio": 0.597
+  },
+  "reasoning_path": "ClientAccount -> Position -> ShareClass -> FeeSchedule (OCR on statement, tickers map to classes)",
+  "sources": [
+   {
+    "document": "Client_Statements_Q3_2026_scanned.pdf",
+    "page": "statement for 452-905342"
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf",
+    "page": "fee tables"
+   },
+   {
+    "document": "Prospectus_Supplement_2026-09-01.pdf",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "question_id": "M20",
+  "type": "cross_document",
+  "question": "For the scanned statement of account 240-996738, what is the asset-weighted current net expense ratio of the Halden Ridge funds held?",
+  "gold_answer": {
+   "funds": [
+    {
+     "ticker": "HRDVAX",
+     "value": 25576.4,
+     "net_expense_ratio": 0.93
+    },
+    {
+     "ticker": "HRCBIX",
+     "value": 5144.96,
+     "net_expense_ratio": 0.4
+    },
+    {
+     "ticker": "HRSCIX",
+     "value": 116039.86,
+     "net_expense_ratio": 0.83
+    },
+    {
+     "ticker": "HRLCIX",
+     "value": 173089.13,
+     "net_expense_ratio": 0.7
+    }
+   ],
+   "weighted_net_expense_ratio": 0.761
+  },
+  "reasoning_path": "ClientAccount -> Position -> ShareClass -> FeeSchedule (OCR on statement, tickers map to classes)",
+  "sources": [
+   {
+    "document": "Client_Statements_Q3_2026_scanned.pdf",
+    "page": "statement for 240-996738"
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Prospectus_2025-10-28.pdf",
+    "page": "fee tables"
+   },
+   {
+    "document": "Prospectus_Supplement_2026-09-01.pdf",
+    "page": 1
+   }
+  ]
+ },
+ {
+  "question_id": "M21",
+  "type": "multi_hop",
+  "question": "The Large Cap Growth Fund manager names a largest relative contributor for fiscal 2026. Which sector is that company in, and how large was the position at year end?",
+  "gold_answer": {
+   "issuer": "Belcor Corp.",
+   "sector": "Consumer Staples",
+   "value_000": 545232,
+   "pct_net_assets": 2.96
+  },
+  "reasoning_path": "Fund -> MD&A -> Issuer -> Sector; Issuer -> Holding",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 2
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "question_id": "M22",
+  "type": "multi_hop",
+  "question": "The Disciplined Value Fund manager names a largest relative contributor for fiscal 2026. Which sector is that company in, and how large was the position at year end?",
+  "gold_answer": {
+   "issuer": "Dynpath Inc.",
+   "sector": "Energy",
+   "value_000": 566525,
+   "pct_net_assets": 7.75
+  },
+  "reasoning_path": "Fund -> MD&A -> Issuer -> Sector; Issuer -> Holding",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 7
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 8
+   }
+  ]
+ },
+ {
+  "question_id": "M23",
+  "type": "multi_hop",
+  "question": "The Small Company Fund manager names a largest relative contributor for fiscal 2026. Which sector is that company in, and how large was the position at year end?",
+  "gold_answer": {
+   "issuer": "Torfield Technologies, Inc.",
+   "sector": "Consumer Discretionary",
+   "value_000": 61614,
+   "pct_net_assets": 1.89
+  },
+  "reasoning_path": "Fund -> MD&A -> Issuer -> Sector; Issuer -> Holding",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 24
+   },
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 25
+   }
+  ]
+ },
+ {
+  "question_id": "M24",
+  "type": "multi_hop",
+  "question": "What is the largest sector in Halden Ridge Large Cap Growth Fund and which is the largest holding within that sector?",
+  "gold_answer": {
+   "sector": "Information Technology",
+   "sector_pct": 18.26,
+   "largest_holding": "Estex Holdings, Inc.",
+   "value_000": 1125462
+  },
+  "reasoning_path": "Fund -> Sector -> Holding",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 3
+   }
+  ]
+ },
+ {
+  "question_id": "M25",
+  "type": "multi_hop",
+  "question": "What is the largest sector in Halden Ridge Small Company Fund and which is the largest holding within that sector?",
+  "gold_answer": {
+   "sector": "Information Technology",
+   "sector_pct": 14.93,
+   "largest_holding": "Corline Group, Inc.",
+   "value_000": 299268
+  },
+  "reasoning_path": "Fund -> Sector -> Holding",
+  "sources": [
+   {
+    "document": "Halden_Ridge_Investment_Trust_Annual_Report_2026-06-30.pdf",
+    "page": 25
+   }
+  ]
+ },
+ {
+  "question_id": "M26",
+  "type": "unanswerable",
+  "question": "How much securities lending income did Large Cap Growth Fund earn in fiscal 2026?",
+  "gold_answer": "Not stated in any document in the pack.",
+  "reasoning_path": "none",
+  "sources": []
+ },
+ {
+  "question_id": "M27",
+  "type": "unanswerable",
+  "question": "What is the expense ratio of Halden Ridge Core Bond Fund Class C?",
+  "gold_answer": "There is no Class C. The funds offer Class A, Class I and Class K only.",
+  "reasoning_path": "none",
+  "sources": []
+ }
+]

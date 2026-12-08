@@ -1,0 +1,52 @@
+[
+ {
+  "request_id": "WR-261110-01011",
+  "breach": "RELEASED_WITHOUT_REQUIRED_APPROVAL",
+  "required": "ONE_PRINCIPAL"
+ },
+ {
+  "request_id": "WR-261110-00341",
+  "breach": "APPROVED_BY_REQUEST_TAKER_NO_AUTHORITY",
+  "approver": "E16411"
+ },
+ {
+  "request_id": "WR-261110-00654",
+  "breach": "APPROVED_BY_REQUEST_TAKER_NO_AUTHORITY",
+  "approver": "E55916"
+ },
+ {
+  "request_id": "WR-261110-00201",
+  "breach": "APPROVED_BY_REQUEST_TAKER_NO_AUTHORITY",
+  "approver": "E55679"
+ },
+ {
+  "request_id": "WR-261112-00322",
+  "breach": "RELEASED_WITHOUT_REQUIRED_APPROVAL",
+  "required": "ONE_PRINCIPAL"
+ },
+ {
+  "request_id": "WR-261117-00745",
+  "breach": "RELEASED_WITHOUT_REQUIRED_APPROVAL",
+  "required": "ONE_PRINCIPAL"
+ },
+ {
+  "request_id": "WR-261117-00843",
+  "breach": "APPROVED_BY_REQUEST_TAKER_NO_AUTHORITY",
+  "approver": "E41517"
+ },
+ {
+  "request_id": "WR-261119-01094",
+  "breach": "RELEASED_WITHOUT_REQUIRED_APPROVAL",
+  "required": "ONE_PRINCIPAL"
+ },
+ {
+  "request_id": "WR-261119-00207",
+  "breach": "RELEASED_WITHOUT_REQUIRED_APPROVAL",
+  "required": "ONE_PRINCIPAL"
+ },
+ {
+  "request_id": "WR-261120-00142",
+  "breach": "APPROVED_BY_REQUEST_TAKER_NO_AUTHORITY",
+  "approver": "E56326"
+ }
+]

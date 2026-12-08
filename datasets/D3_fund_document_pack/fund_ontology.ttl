@@ -1,0 +1,34 @@
+@prefix hr: <https://example.org/haldenridge/funds#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+hr:Trust a owl:Class . hr:Fund a owl:Class . hr:FundOfFunds a owl:Class ; rdfs:subClassOf hr:Fund .
+hr:ShareClass a owl:Class . hr:PortfolioManager a owl:Class . hr:Adviser a owl:Class . hr:SubAdviser a owl:Class ; rdfs:subClassOf hr:Adviser .
+hr:Benchmark a owl:Class . hr:Issuer a owl:Class . hr:Holding a owl:Class . hr:Sector a owl:Class . hr:Country a owl:Class .
+hr:FeeSchedule a owl:Class . hr:Document a owl:Class . hr:ClientAccount a owl:Class . hr:Position a owl:Class .
+
+hr:seriesOf a owl:ObjectProperty ; rdfs:domain hr:Fund ; rdfs:range hr:Trust .
+hr:hasShareClass a owl:ObjectProperty ; rdfs:domain hr:Fund ; rdfs:range hr:ShareClass .
+hr:managedBy a owl:ObjectProperty ; rdfs:domain hr:Fund ; rdfs:range hr:PortfolioManager .
+hr:advisedBy a owl:ObjectProperty ; rdfs:domain hr:Fund ; rdfs:range hr:Adviser .
+hr:benchmarkedTo a owl:ObjectProperty ; rdfs:domain hr:Fund ; rdfs:range hr:Benchmark .
+hr:hasHolding a owl:ObjectProperty ; rdfs:domain hr:Fund ; rdfs:range hr:Holding .
+hr:inIssuer a owl:ObjectProperty ; rdfs:domain hr:Holding ; rdfs:range hr:Issuer .
+hr:inUnderlyingFund a owl:ObjectProperty ; rdfs:domain hr:Holding ; rdfs:range hr:ShareClass .
+hr:inSector a owl:ObjectProperty ; rdfs:domain hr:Issuer ; rdfs:range hr:Sector .
+hr:domiciledIn a owl:ObjectProperty ; rdfs:domain hr:Issuer ; rdfs:range hr:Country .
+hr:hasFeeSchedule a owl:ObjectProperty ; rdfs:domain hr:ShareClass ; rdfs:range hr:FeeSchedule .
+hr:supersedes a owl:ObjectProperty ; rdfs:domain hr:FeeSchedule ; rdfs:range hr:FeeSchedule .
+hr:statedIn a owl:ObjectProperty ; rdfs:range hr:Document .
+hr:hasPosition a owl:ObjectProperty ; rdfs:domain hr:ClientAccount ; rdfs:range hr:Position .
+hr:positionIn a owl:ObjectProperty ; rdfs:domain hr:Position .
+
+hr:ticker a owl:DatatypeProperty ; rdfs:domain hr:ShareClass ; rdfs:range xsd:string .
+hr:percentOfNetAssets a owl:DatatypeProperty ; rdfs:domain hr:Holding ; rdfs:range xsd:decimal .
+hr:valueThousands a owl:DatatypeProperty ; rdfs:domain hr:Holding ; rdfs:range xsd:integer .
+hr:managementFee a owl:DatatypeProperty ; rdfs:domain hr:FeeSchedule ; rdfs:range xsd:decimal .
+hr:netExpenseRatio a owl:DatatypeProperty ; rdfs:domain hr:FeeSchedule ; rdfs:range xsd:decimal .
+hr:effectiveDate a owl:DatatypeProperty ; rdfs:domain hr:FeeSchedule ; rdfs:range xsd:date .
+hr:managerSince a owl:DatatypeProperty ; rdfs:range xsd:gYear .
+hr:sourcePage a owl:DatatypeProperty ; rdfs:range xsd:integer .

@@ -1,0 +1,111 @@
+MARGIN LENDING POLICY
+=====================
+Document ID         POL-BRK-196       
+Title               Margin Lending Policy
+Version             3.4               
+Effective date      January 21, 2025  
+Policy owner        Lindsay Buchanan, Brokerage Operations -
+Classification      Internal          
+Next scheduled review  January 2026      
+
+
+1.0 PURPOSE
+-----------
+Halden Ridge Financial Group is committed to conducting its business in
+accordance with applicable law and regulation. This policy describes how
+the Firm meets its obligations in respect of margin lending, including
+obligations arising under Regulation T, FINRA Rule 4210.
+
+
+2.0 SCOPE
+---------
+This document applies to Brokerage Services. Associates dually
+registered with an affiliate must also comply with that affiliate's
+corresponding policy.
+
+
+4.0 POLICY REQUIREMENTS
+-----------------------
+The following requirements apply. Use of the word "must" denotes a
+mandatory requirement.
+
+  1) Initial margin of 50 percent is required on purchases of marginable
+     equity securities; Regulation T calls must be met by trade date
+     plus four business days.
+  2) House maintenance margin is 30 percent for diversified long equity
+     positions and 40 percent where a single position exceeds 60 percent
+     of account market value.
+  3) Extensions of time are requested through the designated examining
+     authority and limited to five per customer in any rolling 12-month
+     period.
+  4) Accounts designated as pattern day traders must maintain minimum
+     equity of USD 25,000 on any day on which day trading occurs.
+  5) The Firm may liquidate positions without prior notice where equity
+     falls below 20 percent of market value.
+  6) Leveraged and inverse exchange-traded products carry a maintenance
+     requirement equal to the standard requirement multiplied by the
+     leverage factor, capped at 100 percent.
+
+
+5.0 ROLES AND RESPONSIBILITIES
+------------------------------
+  * Compliance provides advice, performs monitoring and testing, and
+    reports results to the Risk Committee.
+  * Brokerage Operations - Margin owns this policy and is responsible
+    for its maintenance, interpretation and periodic review.
+  * Supervisors are accountable for day-to-day adherence within their
+    teams and for escalating exceptions promptly.
+  * Business unit management is responsible for implementing procedures
+    that give effect to these requirements and for ensuring associates
+
+POL-BRK-196                             Page 1
+
+    are trained.
+  * Each associate is responsible for reading, understanding and
+    complying with this policy and for completing assigned training on
+    time.
+
+
+6.0 MONITORING AND CONTROLS
+---------------------------
+Adherence to this policy is monitored through the controls listed below.
+Control descriptions and test procedures are maintained in the control
+standard STD-BRK-113.
+
+  * CTL-BRK-4007 Margin call ageing (daily)
+  * CTL-BRK-4989 Extension limit monitor (continuous)
+  * CTL-BRK-5244 Concentrated position requirement (daily)
+
+
+7.0 EXCEPTIONS
+--------------
+Exceptions to this policy must be requested in writing through
+PolicyHub, supported by a business rationale and compensating controls,
+and approved by the policy owner and the Chief Compliance Officer.
+Exceptions are time-limited to a maximum of 12 months.
+
+
+8.0 NON-COMPLIANCE
+------------------
+Violations are investigated by Compliance in consultation with Human
+Resources. Associates who become aware of a potential violation must
+report it to their supervisor, Compliance or the Ethics Line wtihout
+delay.
+
+
+9.0 RELATED DOCUMENTS
+---------------------
+  * SOP-BRK-197 Daily Margin Call Processing Procedure
+  * STD-BRK-113 Control Standard
+  * POL-ENT-392 Gifts and Business Entertainment
+  * POL-WA-115 Advisory Fee Billing and Corrections
+  * POL-ENT-044 Escalation and Issue Management Policy
+  * POL-ENT-001 Code of Conduct
+
+
+10.0 REVISION HISTORY
+---------------------
+Version             Date                Author              Summary of change 
+3.4                 01/2025             Edward Robles       Incorporated Internal Audit recommendati
+2.0                 03/2024             Lindsay Buchanan    Added references to new systems.
+1.0                 02/2023             Lindsay Buchanan    Initial release.  

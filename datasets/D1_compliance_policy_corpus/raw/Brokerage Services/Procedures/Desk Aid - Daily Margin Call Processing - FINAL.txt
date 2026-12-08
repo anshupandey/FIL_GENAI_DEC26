@@ -1,0 +1,25 @@
+QUICK REFERENCE: DAILY MARGIN CALL PROCESSING
+=============================================
+Print and keep at your desk. For branch and service centre use only.
+
+  1) The overnight margin run in Ledgerline produces the call file by 06:30
+     ET.
+  2) Margin Analysts issue call notices by secure message, and by telephone
+     for calls above USD 10,000.
+  3) Maintenance calls are due within three business days; house calls within
+     one.
+  4) Unmet calls are liquidated in the order: money market sweep, then largest
+     liquid position.
+  5) All extensions and liquidations are logged with the analyst ID and reason
+     code.
+
+REMEMBER:
+
+  * Initial margin of 50 percent is required on purchases of marginable equity
+    securities; Regulation T calls must be met by trade date plus four
+    business days.
+  * House maintenance margin is 30 percent for diversified long equity
+    positions and 40 percent where a single position exceeds 60 percent of
+    account market value.
+
+Questions? Call the Service Desk on ext. 4-7724

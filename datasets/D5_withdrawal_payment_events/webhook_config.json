@@ -1,0 +1,40 @@
+{
+ "signature_header": "X-HR-Signature",
+ "timestamp_header": "X-HR-Timestamp",
+ "event_id_header": "X-HR-Event-Id",
+ "attempt_header": "X-HR-Delivery-Attempt",
+ "scheme": "v1=HEX(HMAC_SHA256(secret, timestamp + '.' + raw_body))",
+ "timestamp_tolerance_seconds": 300,
+ "secrets": [
+  {
+   "id": "previous",
+   "value": "whsec_prev_7f3a9c2e5b1d4860a2c4e6f8",
+   "valid_until": "2026-11-15T00:00:00+00:00"
+  },
+  {
+   "id": "current",
+   "value": "whsec_curr_c41d8e0b9a7f6352d1e3f5a7",
+   "valid_from": "2026-11-14T00:00:00+00:00"
+  }
+ ],
+ "schemas": {
+  "2.0": "event_id, type, occurred_at (ISO 8601 UTC), data{account_id, request_id, amount (decimal string, USD), ...}",
+  "1": "legacy gateway: id, event, ts (epoch seconds), payload{acct, req, amt (integer cents), ...}"
+ },
+ "event_types": [
+  "withdrawal.requested",
+  "withdrawal.approved",
+  "withdrawal.released",
+  "withdrawal.cancelled",
+  "payment.returned",
+  "deposit.posted",
+  "contact.changed",
+  "hold.placed",
+  "statement.ready",
+  "login.alert"
+ ],
+ "wire_fee": {
+  "WIRE_DOMESTIC": "25.00",
+  "WIRE_INTL": "45.00"
+ }
+}

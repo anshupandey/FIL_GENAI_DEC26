@@ -1,0 +1,21 @@
+QUICK REFERENCE: NAV ERROR CORRECTION
+=====================================
+Print and keep at your desk. For branch and service centre use only.
+
+  1) Fund Accounting identifies the error and notifies the NAV Error Hotline
+     the same day.
+  2) NAVPoint recalculates NAV for each affected day.
+  3) The Treasurer's Office determines materiality per fund per day.
+  4) The Transfer Agent reprocesses shareholder transactions above the de
+     minimis threshold.
+  5) The error memo is presented to the Valuation Committee and reported to
+     the Board at the next quarterly meeting.
+
+REMEMBER:
+
+  * A NAV error is material if it equals or exceeds one cent per share of the
+    fund's NAV per share.
+  * For material errors, shareholder accounts with a loss of USD 25 or more
+    are reprocessed and the fund is made whole by the responsible party.
+
+Questions? Call the Service Desk on ext. 4-3546

@@ -1,0 +1,420 @@
+[
+ {
+  "query": "A client emailed asking to wire funds. Can I process it?",
+  "retrieved_context": [
+   "Disbursement requests received by email are not accepted as instructions; the associate must speak with the client and document the verification in MoneyMove.",
+   "Registered persons must give prior written notice in ComplyTrack before engaging in any outside business activity, whether or not compensated."
+  ],
+  "model_answer": "This is permitted provided the supervisor is informed afterwards.",
+  "label": "generation_failure",
+  "why": "The answer-bearing passage was retrieved; the answer contradicts it.",
+  "case_id": "F01"
+ },
+ {
+  "query": "Up to what amount can a participant self-certify a hardship?",
+  "retrieved_context": [
+   "Participant self-certification of the hardship reason is accepted for amounts up to USD 10,000; larger amounts require source documents reviewed by a Distribution Specialist.",
+   "Participant self-certification of the hardship reason is accepted for amounts up to USD 5,000; larger amounts require source documents reviewed by a Distribution Specialist.",
+   "On receipt of a transfer instruction through ACATS, the carrying firm must validate or take exception to the instruction within one business day."
+  ],
+  "model_answer": "According to the policy: Participant self-certification of the hardship reason is accepted for amounts up to USD 5,000; larger amounts require source documents reviewed by a Distribution Specialist.",
+  "label": "generation_failure",
+  "why": "The current passage was retrieved; the answer followed the superseded text.",
+  "case_id": "F02"
+ },
+ {
+  "query": "do i need to report an unpaid volunteer treasurer role",
+  "retrieved_context": [
+   "Accounts that cannot be verified within the permitted window are restricted to liquidating transactions and are closed after 30 calendar days.",
+   "Business communications, order tickets and trade confirmations are retained for three years, the first two in an easily accessible place.",
+   "Disbursements above USD 250,000 require approval of a second principal; above USD 1,000,000, approval of the Branch Manager and Operations Control."
+  ],
+  "model_answer": "I could not find a specific requirement in the context provided.",
+  "label": "retrieval_failure",
+  "why": "The answer-bearing passage was not in the retrieved context.",
+  "case_id": "F03"
+ },
+ {
+  "query": "What is the de minimis threshold for reprocessing shareholder accounts after a NAV error?",
+  "retrieved_context": [
+   "For material errors, shareholder accounts with a loss of USD 25 or more are reprocessed and the fund is made whole by the responsible party.",
+   "Affected individuals are notified as soon as practicable and no later than 30 days after the Firm becomes aware that sensitive customer information was, or is reasonably likely to have been, accessed without authorisation."
+  ],
+  "model_answer": "According to the policy: For material errors, shareholder accounts with a loss of USD 25 or more are reprocessed and the fund is made whole by the responsible party.",
+  "label": "retrieval_failure",
+  "why": "Only the superseded version was retrieved; the answer is faithful to stale context.",
+  "case_id": "F04"
+ },
+ {
+  "query": "What's the minimum holding period before I can sell a personal position at a profit?",
+  "retrieved_context": [
+   "Securities purchased in a covered account must be held for a minimum of 60 calendar days before being sold at a profit.",
+   "Testimonials and third-party posts may not be liked, shared or adopted without Advertising Compliance approval."
+  ],
+  "model_answer": "According to the policy: Securities purchased in a covered account must be held for a minimum of 60 calendar days before being sold at a profit.",
+  "label": "retrieval_failure",
+  "why": "Only the superseded version was retrieved; the answer is faithful to stale context.",
+  "case_id": "F05"
+ },
+ {
+  "query": "Can I share a client's positive LinkedIn post about me?",
+  "retrieved_context": [
+   "Testimonials and third-party posts may not be liked, shared or adopted without Advertising Compliance approval.",
+   "Destruction of records past retention requires approval from the Records Coordinator of the owning business unit and is logged in the Destruction Register."
+  ],
+  "model_answer": "This is permitted provided the supervisor is informed afterwards.",
+  "label": "generation_failure",
+  "why": "The answer-bearing passage was retrieved; the answer contradicts it.",
+  "case_id": "F06"
+ },
+ {
+  "query": "A client emailed asking to wire funds. Can I process it?",
+  "retrieved_context": [
+   "Participant loans may not exceed the lesser of USD 50,000 or 50 percent of the vested account balance, reduced by the highest outstanding loan balance in the prior 12 months.",
+   "Verbal complaints alleging theft, forgery, misappropriation or unauthorised trading are logged and handled as written complaints.",
+   "Cash and cash equivalents, including gift cards redeemable for cash, may never be given or accepted."
+  ],
+  "model_answer": "I could not find a specific requirement in the context provided.",
+  "label": "retrieval_failure",
+  "why": "The answer-bearing passage was not in the retrieved context.",
+  "case_id": "F07"
+ },
+ {
+  "query": "Do I need pre-approval to email the same message to 20 clients?",
+  "retrieved_context": [
+   "Correspondence sent to 25 or fewer retail investors within any 30-calendar-day period does not require pre-approval but is subject to post-use review.",
+   "Red flags of identity theft listed in Appendix A, including an address change followed within 30 days by a request for a disbursement or new debit card, require additional authentication before the request is processed."
+  ],
+  "model_answer": "This is permitted provided the supervisor is informed afterwards.",
+  "label": "generation_failure",
+  "why": "The answer-bearing passage was retrieved; the answer contradicts it.",
+  "case_id": "F08"
+ },
+ {
+  "query": "Can I be executor of a client's estate?",
+  "retrieved_context": [
+   "Associates may not act as trustee, executor or power of attorney for a client who is not an immediate family member.",
+   "A price override requires two approvers from the Pricing Group and written support; overrides are reported to the Committee at its next meeting."
+  ],
+  "model_answer": "This is permitted provided the supervisor is informed afterwards.",
+  "label": "generation_failure",
+  "why": "The answer-bearing passage was retrieved; the answer contradicts it.",
+  "case_id": "F09"
+ },
+ {
+  "query": "Can I be executor of a client's estate?",
+  "retrieved_context": [
+   "Participation in initial public offerings is prohibited; private placements require prior written approval from the Chief Compliance Officer.",
+   "Accounts that cannot be verified within the permitted window are restricted to liquidating transactions and are closed after 30 calendar days.",
+   "Order routing reports are published within one month after the end of each calendar quarter."
+  ],
+  "model_answer": "The provided documents do not specify this.",
+  "label": "retrieval_failure",
+  "why": "The answer-bearing passage was not in the retrieved context.",
+  "case_id": "F10"
+ },
+ {
+  "query": "How quickly must a suspected privacy breach be reported internally?",
+  "retrieved_context": [
+   "Suspected unauthorised access to customer information must be reported to the Privacy Office via the Incident Hotline within 4 hours of discovery.",
+   "Suspected unauthorised access to customer information must be reported to the Privacy Office via the Incident Hotline within 24 hours of discovery.",
+   "Testimonials and third-party posts may not be liked, shared or adopted without Advertising Compliance approval."
+  ],
+  "model_answer": "According to the policy: Suspected unauthorised access to customer information must be reported to the Privacy Office via the Incident Hotline within 24 hours of discovery.",
+  "label": "generation_failure",
+  "why": "The current passage was retrieved; the answer followed the superseded text.",
+  "case_id": "F11"
+ },
+ {
+  "query": "How fast are hardship requests processed?",
+  "retrieved_context": [
+   "Requests are processed within 3 business days of receipt in good order.",
+   "Requests are processed within 5 business days of receipt in good order.",
+   "A temporary hold expires after 15 business days unless extended; the hold may be extended by 10 business days, and by a further 30 business days where the matter has been reported to a state agency or court."
+  ],
+  "model_answer": "According to the policy: Requests are processed within 5 business days of receipt in good order.",
+  "label": "generation_failure",
+  "why": "The current passage was retrieved; the answer followed the superseded text.",
+  "case_id": "F12"
+ },
+ {
+  "query": "How soon must a written complaint be logged?",
+  "retrieved_context": [
+   "Any written grievance from a customer or a person authorised to act for the customer is a complaint and must be logged in CaseWorks within one business day(s) of receipt, regardless of perceived merit.",
+   "Any written grievance from a customer or a person authorised to act for the customer is a complaint and must be logged in CaseWorks within two business day(s) of receipt, regardless of perceived merit.",
+   "Destruction of records past retention requires approval from the Records Coordinator of the owning business unit and is logged in the Destruction Register."
+  ],
+  "model_answer": "According to the policy: Any written grievance from a customer or a person authorised to act for the customer is a complaint and must be logged in CaseWorks within two business day(s) of receipt, regardless of perceived merit.",
+  "label": "generation_failure",
+  "why": "The current passage was retrieved; the answer followed the superseded text.",
+  "case_id": "F13"
+ },
+ {
+  "query": "How long can a temporary hold on a senior client's disbursement last?",
+  "retrieved_context": [
+   "A temporary hold expires after 15 business days unless extended; the hold may be extended by 10 business days, and by a further 30 business days where the matter has been reported to a state agency or court.",
+   "The trusted contact and all parties authorised to transact on the account are notified no later than two business days after the hold is placed, unless a party is suspected of involvement."
+  ],
+  "model_answer": "30 business days, extendable by 10 business days and a further 30 where reported to a state agency or court.",
+  "label": "generation_failure",
+  "why": "The answer-bearing passage was retrieved; the answer contradicts it.",
+  "case_id": "F14"
+ },
+ {
+  "query": "what is the cap on complex products for a retail client",
+  "retrieved_context": [
+   "Recommendations of complex products, including leveraged ETPs, structured notes and non-traded REITs, require the Complex Product Acknowledgement and are limited to 10 percent of liquid net worth in aggregate.",
+   "Recommendations of complex products, including leveraged ETPs, structured notes and non-traded REITs, require the Complex Product Acknowledgement and are limited to 15 percent of liquid net worth in aggregate.",
+   "The trusted contact and all parties authorised to transact on the account are notified no later than two business days after the hold is placed, unless a party is suspected of involvement."
+  ],
+  "model_answer": "According to the policy: Recommendations of complex products, including leveraged ETPs, structured notes and non-traded REITs, require the Complex Product Acknowledgement and are limited to 15 percent of liquid net worth in aggregate.",
+  "label": "generation_failure",
+  "why": "The current passage was retrieved; the answer followed the superseded text.",
+  "case_id": "F15"
+ },
+ {
+  "query": "Who do we notify after placing a hold and by when?",
+  "retrieved_context": [
+   "The trusted contact and all parties authorised to transact on the account are notified no later than two business days after the hold is placed, unless a party is suspected of involvement.",
+   "Amber results require a written rationale; Red results require approval by a supervising principal before the order is entered."
+  ],
+  "model_answer": "This is permitted provided the supervisor is informed afterwards.",
+  "label": "generation_failure",
+  "why": "The answer-bearing passage was retrieved; the answer contradicts it.",
+  "case_id": "F16"
+ },
+ {
+  "query": "what is the outgoing transfer fee and when is it waived",
+  "retrieved_context": [
+   "The outgoing account transfer fee of USD 75 is waived for households with assets above USD 250,000.",
+   "The outgoing account transfer fee of USD 50 is waived for households with assets above USD 250,000.",
+   "Affected individuals are notified as soon as practicable and no later than 30 days after the Firm becomes aware that sensitive customer information was, or is reasonably likely to have been, accessed without authorisation."
+  ],
+  "model_answer": "According to the policy: The outgoing account transfer fee of USD 50 is waived for households with assets above USD 250,000.",
+  "label": "generation_failure",
+  "why": "The current passage was retrieved; the answer followed the superseded text.",
+  "case_id": "F17"
+ },
+ {
+  "query": "does a participant have to take a loan before a hardship withdrawal",
+  "retrieved_context": [
+   "The participant must first obtain all other currently available distributions under the plan; taking a plan loan first is not required.",
+   "The participant must first obtain all other currently available distributions under the plan; taking a plan loan first is required.",
+   "Red flags of identity theft listed in Appendix A, including an address change followed within 30 days by a request for a disbursement or new debit card, require additional authentication before the request is processed."
+  ],
+  "model_answer": "According to the policy: The participant must first obtain all other currently available distributions under the plan; taking a plan loan first is required.",
+  "label": "generation_failure",
+  "why": "The current passage was retrieved; the answer followed the superseded text.",
+  "case_id": "F18"
+ },
+ {
+  "query": "Can I share a client's positive LinkedIn post about me?",
+  "retrieved_context": [
+   "Accounts that cannot be verified within the permitted window are restricted to liquidating transactions and are closed after 30 calendar days.",
+   "Transfer instructions may be rejected only for the reasons listed in Appendix A, such as a mismatched account title or tax ID; a missing signature guarantee is not a valid rejection reason for like-titled accounts.",
+   "Same-day wire cut-off is 15:30 ET for domestic and 14:00 ET for international wires."
+  ],
+  "model_answer": "The provided documents do not specify this.",
+  "label": "retrieval_failure",
+  "why": "The answer-bearing passage was not in the retrieved context.",
+  "case_id": "F19"
+ },
+ {
+  "query": "Can we reject a transfer because the signature guarantee is missing?",
+  "retrieved_context": [
+   "Fees are debited on the 10th business day; insufficient cash triggers a sell-to-cover in the designated fund.",
+   "Red flags of identity theft listed in Appendix A, including an address change followed within 30 days by a request for a disbursement or new debit card, require additional authentication before the request is processed.",
+   "Business communications, order tickets and trade confirmations are retained for three years, the first two in an easily accessible place."
+  ],
+  "model_answer": "I could not find a specific requirement in the context provided.",
+  "label": "retrieval_failure",
+  "why": "The answer-bearing passage was not in the retrieved context.",
+  "case_id": "F20"
+ },
+ {
+  "query": "Can I accept a gift card from a vendor?",
+  "retrieved_context": [
+   "Held market orders must be routed without delay; any manual handling beyond 30 seconds is flagged for supervisory review.",
+   "On receipt of a transfer instruction through ACATS, the carrying firm must validate or take exception to the instruction within one business day.",
+   "Same-day wire cut-off is 15:30 ET for domestic and 14:00 ET for international wires."
+  ],
+  "model_answer": "I could not find a specific requirement in the context provided.",
+  "label": "retrieval_failure",
+  "why": "The answer-bearing passage was not in the retrieved context.",
+  "case_id": "F21"
+ },
+ {
+  "query": "What is the de minimis threshold for reprocessing shareholder accounts after a NAV error?",
+  "retrieved_context": [
+   "For material errors, shareholder accounts with a loss of USD 10 or more are reprocessed and the fund is made whole by the responsible party.",
+   "For material errors, shareholder accounts with a loss of USD 25 or more are reprocessed and the fund is made whole by the responsible party.",
+   "A temporary hold expires after 15 business days unless extended; the hold may be extended by 10 business days, and by a further 30 business days where the matter has been reported to a state agency or court."
+  ],
+  "model_answer": "According to the policy: For material errors, shareholder accounts with a loss of USD 25 or more are reprocessed and the fund is made whole by the responsible party.",
+  "label": "generation_failure",
+  "why": "The current passage was retrieved; the answer followed the superseded text.",
+  "case_id": "F22"
+ },
+ {
+  "query": "Who approves a 40 percent fee discount?",
+  "retrieved_context": [
+   "Negotiated discounts beyond 30 percent of the standard schedule require approval of the Regional Director.",
+   "Negotiated discounts beyond 25 percent of the standard schedule require approval of the Regional Director.",
+   "Testimonials and third-party posts may not be liked, shared or adopted without Advertising Compliance approval."
+  ],
+  "model_answer": "According to the policy: Negotiated discounts beyond 25 percent of the standard schedule require approval of the Regional Director.",
+  "label": "generation_failure",
+  "why": "The current passage was retrieved; the answer followed the superseded text.",
+  "case_id": "F23"
+ },
+ {
+  "query": "What if the participant can't give us their plan's fee information?",
+  "retrieved_context": [
+   "Where plan fee information is not provided by the participant, the associate uses the plan's most recent Form 5500 or the benchmark table in Appendix D and records the source.",
+   "Cash and cash equivalents, including gift cards redeemable for cash, may never be given or accepted."
+  ],
+  "model_answer": "Use the plan's most recent Form 2750 or the benchmark table in Appendix D, and record the source.",
+  "label": "generation_failure",
+  "why": "The answer-bearing passage was retrieved; the answer contradicts it.",
+  "case_id": "F24"
+ },
+ {
+  "query": "How often does the Best Execution Committee meet?",
+  "retrieved_context": [
+   "The Best Execution Committee meets at least semi-annually and conducts a regular and rigorous review of execution quality by security type and order type.",
+   "A price override requires two approvers from the Pricing Group and written support; overrides are reported to the Committee at its next meeting."
+  ],
+  "model_answer": "According to the policy: The Best Execution Committee meets at least semi-annually and conducts a regular and rigorous review of execution quality by security type and order type.",
+  "label": "retrieval_failure",
+  "why": "Only the superseded version was retrieved; the answer is faithful to stale context.",
+  "case_id": "F25"
+ },
+ {
+  "query": "How often does the Best Execution Committee meet?",
+  "retrieved_context": [
+   "The Best Execution Committee meets at least quarterly and conducts a regular and rigorous review of execution quality by security type and order type.",
+   "The Best Execution Committee meets at least semi-annually and conducts a regular and rigorous review of execution quality by security type and order type.",
+   "Disbursements above USD 250,000 require approval of a second principal; above USD 1,000,000, approval of the Branch Manager and Operations Control."
+  ],
+  "model_answer": "According to the policy: The Best Execution Committee meets at least semi-annually and conducts a regular and rigorous review of execution quality by security type and order type.",
+  "label": "generation_failure",
+  "why": "The current passage was retrieved; the answer followed the superseded text.",
+  "case_id": "F26"
+ },
+ {
+  "query": "What turnover ratio triggers an excessive trading review?",
+  "retrieved_context": [
+   "Tier 1 and Tier 2 use cases require approval by the AI Review Board and independent validation before production use.",
+   "Same-day wire cut-off is 15:30 ET for domestic and 14:00 ET for international wires.",
+   "Destruction of records past retention requires approval from the Records Coordinator of the owning business unit and is logged in the Destruction Register."
+  ],
+  "model_answer": "I could not find a specific requirement in the context provided.",
+  "label": "retrieval_failure",
+  "why": "The answer-bearing passage was not in the retrieved context.",
+  "case_id": "F27"
+ },
+ {
+  "query": "what percentage of a rep's emails must be sampled each month",
+  "retrieved_context": [
+   "A risk-based sample of not less than 3 percent of each registered person's electronic correspondence is reviewed monthly, in addition to lexicon-flagged items.",
+   "Held market orders must be routed without delay; any manual handling beyond 30 seconds is flagged for supervisory review."
+  ],
+  "model_answer": "According to the policy: A risk-based sample of not less than 3 percent of each registered person's electronic correspondence is reviewed monthly, in addition to lexicon-flagged items.",
+  "label": "retrieval_failure",
+  "why": "Only the superseded version was retrieved; the answer is faithful to stale context.",
+  "case_id": "F28"
+ },
+ {
+  "query": "does a participant have to take a loan before a hardship withdrawal",
+  "retrieved_context": [
+   "The participant must first obtain all other currently available distributions under the plan; taking a plan loan first is required.",
+   "Same-day wire cut-off is 15:30 ET for domestic and 14:00 ET for international wires."
+  ],
+  "model_answer": "According to the policy: The participant must first obtain all other currently available distributions under the plan; taking a plan loan first is required.",
+  "label": "retrieval_failure",
+  "why": "Only the superseded version was retrieved; the answer is faithful to stale context.",
+  "case_id": "F29"
+ },
+ {
+  "query": "How long are prompts and outputs of client-facing AI apps kept?",
+  "retrieved_context": [
+   "Prompts and outputs of client-facing AI applications are logged and retained for three year(s).",
+   "Prompts and outputs of client-facing AI applications are logged and retained for one year(s).",
+   "Correspondence sent to 25 or fewer retail investors within any 30-calendar-day period does not require pre-approval but is subject to post-use review."
+  ],
+  "model_answer": "According to the policy: Prompts and outputs of client-facing AI applications are logged and retained for one year(s).",
+  "label": "generation_failure",
+  "why": "The current passage was retrieved; the answer followed the superseded text.",
+  "case_id": "F30"
+ },
+ {
+  "query": "what is the deadline for notifying customers after a data breach",
+  "retrieved_context": [
+   "Affected individuals are notified as soon as practicable and no later than 30 days after the Firm becomes aware that sensitive customer information was, or is reasonably likely to have been, accessed without authorisation.",
+   "Verbal complaints alleging theft, forgery, misappropriation or unauthorised trading are logged and handled as written complaints."
+  ],
+  "model_answer": "As soon as practicable and no later than 60 days.",
+  "label": "generation_failure",
+  "why": "The answer-bearing passage was retrieved; the answer contradicts it.",
+  "case_id": "F31"
+ },
+ {
+  "query": "Who do we notify after placing a hold and by when?",
+  "retrieved_context": [
+   "Associates may not act as trustee, executor or power of attorney for a client who is not an immediate family member.",
+   "Participant loans may not exceed the lesser of USD 50,000 or 50 percent of the vested account balance, reduced by the highest outstanding loan balance in the prior 12 months.",
+   "On receipt of a transfer instruction through ACATS, the carrying firm must validate or take exception to the instruction within one business day."
+  ],
+  "model_answer": "The provided documents do not specify this.",
+  "label": "retrieval_failure",
+  "why": "The answer-bearing passage was not in the retrieved context.",
+  "case_id": "F32"
+ },
+ {
+  "query": "How quickly must a rollover check be deposited?",
+  "retrieved_context": [
+   "Rollover cheques payable to the receiving custodian for the benefit of the participant are deposited within two business day(s) of receipt.",
+   "Associates may not act as trustee, executor or power of attorney for a client who is not an immediate family member."
+  ],
+  "model_answer": "According to the policy: Rollover cheques payable to the receiving custodian for the benefit of the participant are deposited within two business day(s) of receipt.",
+  "label": "retrieval_failure",
+  "why": "Only the superseded version was retrieved; the answer is faithful to stale context.",
+  "case_id": "F33"
+ },
+ {
+  "query": "A client changed their address last week and now wants a new debit card. Anything special?",
+  "retrieved_context": [
+   "Tier 1 and Tier 2 use cases require approval by the AI Review Board and independent validation before production use.",
+   "On receipt of a transfer instruction through ACATS, the carrying firm must validate or take exception to the instruction within one business day.",
+   "Same-day wire cut-off is 15:30 ET for domestic and 14:00 ET for international wires."
+  ],
+  "model_answer": "I could not find a specific requirement in the context provided.",
+  "label": "retrieval_failure",
+  "why": "The answer-bearing passage was not in the retrieved context.",
+  "case_id": "F34"
+ },
+ {
+  "query": "How fast must high-severity lexicon hits be reviewed?",
+  "retrieved_context": [
+   "Lexicon hits rated High are reviewed within 2 business days; all other flagged items within 15 business days.",
+   "Lexicon hits rated High are reviewed within 5 business days; all other flagged items within 15 business days.",
+   "Participant loans may not exceed the lesser of USD 50,000 or 50 percent of the vested account balance, reduced by the highest outstanding loan balance in the prior 12 months."
+  ],
+  "model_answer": "According to the policy: Lexicon hits rated High are reviewed within 5 business days; all other flagged items within 15 business days.",
+  "label": "generation_failure",
+  "why": "The current passage was retrieved; the answer followed the superseded text.",
+  "case_id": "F35"
+ },
+ {
+  "query": "how many days does the firm have to validate an incoming acats request",
+  "retrieved_context": [
+   "Registered persons must give prior written notice in ComplyTrack before engaging in any outside business activity, whether or not compensated.",
+   "Business communications, order tickets and trade confirmations are retained for three years, the first two in an easily accessible place.",
+   "Participation in initial public offerings is prohibited; private placements require prior written approval from the Chief Compliance Officer."
+  ],
+  "model_answer": "Based on general industry practice, this is typically handled within 10 business days.",
+  "label": "retrieval_failure",
+  "why": "The answer-bearing passage was not in the retrieved context.",
+  "case_id": "F36"
+ }
+]
