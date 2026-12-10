@@ -224,3 +224,6 @@ __marimo__/
 
 # Project virtual environment
 genai-p3/
+
+# Runtime caches / generated artifacts (HF models, embeddings, Qdrant, DB copies)
+work/
