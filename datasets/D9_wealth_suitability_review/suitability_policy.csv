@@ -1,0 +1,5 @@
+risk_profile,max_risk_rating,max_issuer_group_pct,complex_products_allowed
+Conservative,3,10,N
+Balanced,4,15,N
+Growth,6,20,Y
+Aggressive,7,25,Y

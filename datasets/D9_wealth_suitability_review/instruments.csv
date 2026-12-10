@@ -1,0 +1,44 @@
+instrument_id,instrument_name,asset_class,risk_rating,issuer_id
+HRX100200,Pinecrest Sovereign 2.5% 2031,Sovereign bond,1,ISS-1007
+HRX100207,Pinecrest Sovereign 3.1% 2036,Govt bond,2,ISS-1007
+HRX100214,Tessaly Sterling Liquidity Fund,MMF,1,ISS-1016
+HRX100221,Calder Vane Bank 4.1% 2029,IG corporate,2,ISS-1011
+HRX100228,Northmere Capital 3.4% 2030,Corporate bond,3,ISS-1008
+HRX100235,Thornbury Utilities 4.6% 2031,Investment-grade corporate bond,2,ISS-1035
+HRX100242,Castellan Foods 4.6% 2032,Investment-grade corporate bond,3,ISS-1032
+HRX100249,Dunmore Telecom 4.1% 2033,IG bond,3,ISS-1031
+HRX100256,Brightwater Life 4.1% 2034,IG bond,2,ISS-1020
+HRX100263,Ostrava Pacific Shipping 8.0% 2028,Speculative-grade bond,5,ISS-1015
+HRX100270,Ridgeback Mining 7.2% 2029,Sub-investment-grade debt,6,ISS-1033
+HRX100277,Vane Leasing 8.0% 2030,HY bond,5,ISS-1013
+HRX100284,Marlowe Freight 9.25% 2031,Speculative-grade bond,5,
+HRX100291,Lumen Ostrava Finance 7.2% 2032,High-yield bond,6,ISS-1026
+HRX100298,Harrowgate Lending (Northmere) 7.2% 2033,Speculative-grade bond,6,ISS-1025
+HRX100305,Evenlode Software ordinary shares,Large-cap equity,4,ISS-1034
+HRX100312,Saxby Motors ordinary shares,Blue chip,4,ISS-1036
+HRX100319,Calder Vane Bank ordinary shares,Blue chip,4,ISS-1011
+HRX100326,Ostrava Pacific Energy ordinary shares,Large-cap equity,4,ISS-1014
+HRX100333,Meridian Health Systems ordinary shares,Blue chip,4,ISS-1024
+HRX100340,Hollis Ferrand ordinary shares,Large-cap equity,4,
+HRX100347,Solvang Biotech ordinary shares,Smaller companies,6,ISS-1029
+HRX100354,Quarry Lane Industries ordinary shares,Smaller companies,5,ISS-1028
+HRX100361,Aldgate Meridian Retail ordinary shares,Small cap,5,ISS-1023
+HRX100368,Ostrava Pacific Energy ADR,Emerging markets,5,ISS-1014
+HRX100375,Northmere Autocallable Note 2029 (Series 14),Structured note,6,ISS-1009
+HRX100382,Northmere Capital-at-Risk Note 2028,Structured note,6,ISS-1009
+HRX100389,Calder Vane Equity-Linked Note 2030,Structured note,6,ISS-1012
+HRX100396,Kestrel Row Step-Down Note 2029,Autocallable,7,
+HRX100403,Tessaly 2x Daily Technology ETF,Geared ETF,7,ISS-1018
+HRX100410,Tessaly 3x Daily Energy ETF,Leveraged tracker,7,ISS-1018
+HRX100417,Kestrel Row Covered Call Overlay,Listed options,5,ISS-1021
+HRX100424,Tessaly Direct Lending Fund II,Private debt,6,ISS-1017
+HRX100431,Kestrel Row Senior Credit Fund,Private debt,6,ISS-1022
+HRX100438,Brightwater Global Equity Fund,Equity fund,4,ISS-1019
+HRX100445,Brightwater Strategic Income Fund,Bond fund,3,ISS-1019
+HRX100452,Tessaly High Income Bond Fund,Fixed-income fund,4,ISS-1016
+HRX100459,Northmere Cautious Managed Fund,Multi-asset fund,3,ISS-1010
+HRX100466,Northmere Balanced Growth Fund,Balanced fund,4,ISS-1010
+HRX100473,Tessaly Gilt and Treasury Fund,Fixed-income fund,2,ISS-1016
+HRX100480,Brightwater Multi-Manager Portfolio,Fund of funds,3,ISS-1019
+HRX100487,Tessaly Select Managers Fund,FoF,4,ISS-1016
+HRX100494,Kestrel Row Diversified Alternatives Fund,Balanced fund,5,

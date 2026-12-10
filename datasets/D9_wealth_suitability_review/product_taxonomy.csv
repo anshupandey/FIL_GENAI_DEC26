@@ -1,0 +1,21 @@
+concept,preferred_label,alternative_labels,broader
+cash,Cash and equivalents,,
+mmf,Money market fund,MMF|Liquidity fund,cash
+fixed_income,Fixed income,Bonds|Debt,
+govt_bond,Government bond,Sovereign bond|Govt bond|Treasury,fixed_income
+ig_bond,Investment-grade corporate bond,IG corporate|IG bond|Corporate bond,fixed_income
+hy_bond,High-yield bond,Junk bond|HY bond|Sub-investment-grade debt|Speculative-grade bond,fixed_income
+equity,Equity,Shares|Stocks,
+large_cap,Large-cap equity,Blue chip|Large cap,equity
+small_cap,Small-cap equity,Small cap|Smaller companies,equity
+em_equity,Emerging-market equity,EM equity|Emerging markets,equity
+fund,Fund,Collective investment,
+equity_fund,Equity fund,Stock fund,fund
+bond_fund,Bond fund,Fixed-income fund,fund
+multi_asset,Multi-asset fund,Balanced fund|Mixed fund,fund
+fof,Fund of funds,FoF|Multi-manager fund,fund
+complex,Complex product,Complex instrument|Non-vanilla product,
+structured_note,Structured note,Structured product|Autocallable|Capital-at-risk note,complex
+lev_etf,Leveraged ETF,Geared ETF|2x ETF|Leveraged tracker,complex
+options,Options strategy,Listed options|Derivative overlay,complex
+private_credit,Private credit fund,Direct lending fund|Private debt,complex

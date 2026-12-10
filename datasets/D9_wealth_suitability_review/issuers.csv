@@ -1,0 +1,38 @@
+issuer_id,issuer_name,parent_issuer_id,sector,country
+ISS-1000,Northmere Group,,Financials,UK
+ISS-1001,Calder Vane Holdings,,Financials,US
+ISS-1002,Ostrava Pacific,,Energy,IE
+ISS-1003,Tessaly Financial,,Financials,LU
+ISS-1004,Brightwater Mutual,,Financials,IE
+ISS-1005,Kestrel Row Capital,,Financials,UK
+ISS-1006,Aldgate Meridian,,Consumer,UK
+ISS-1007,Pinecrest Sovereign Trust,,Government,UK
+ISS-1008,Northmere Capital,ISS-1000,Financials,US
+ISS-1009,Northmere Structured Solutions,ISS-1000,Financials,UK
+ISS-1010,Northmere Asset Management,ISS-1000,Financials,LU
+ISS-1011,Calder Vane Bank,ISS-1001,Financials,US
+ISS-1012,Calder Vane Securities,ISS-1001,Financials,LU
+ISS-1013,Vane Leasing,ISS-1001,Financials,US
+ISS-1014,Ostrava Pacific Energy,ISS-1002,Energy,UK
+ISS-1015,Ostrava Pacific Shipping,ISS-1002,Energy,US
+ISS-1016,Tessaly Funds,ISS-1003,Financials,UK
+ISS-1017,Tessaly Private Markets,ISS-1003,Financials,US
+ISS-1018,Tessaly Index Services,ISS-1003,Financials,US
+ISS-1019,Brightwater Investments,ISS-1004,Financials,LU
+ISS-1020,Brightwater Life,ISS-1004,Financials,IE
+ISS-1021,Kestrel Row Partners,ISS-1005,Financials,LU
+ISS-1022,Kestrel Row Credit,ISS-1005,Financials,UK
+ISS-1023,Aldgate Meridian Retail,ISS-1006,Consumer,UK
+ISS-1024,Meridian Health Systems,ISS-1006,Consumer,UK
+ISS-1025,Harrowgate Lending (Northmere),ISS-1008,Financials,US
+ISS-1026,Lumen Ostrava Finance,ISS-1014,Financials,US
+ISS-1027,Hollis Ferrand,,Industrials,CA
+ISS-1028,Quarry Lane Industries,,Consumer,CA
+ISS-1029,Solvang Biotech,,Consumer,UK
+ISS-1030,Marlowe Freight,,Technology,UK
+ISS-1031,Dunmore Telecom,,Consumer,CA
+ISS-1032,Castellan Foods,,Consumer,UK
+ISS-1033,Ridgeback Mining,,Consumer,CA
+ISS-1034,Evenlode Software,,Technology,US
+ISS-1035,Thornbury Utilities,,Technology,UK
+ISS-1036,Saxby Motors,,Technology,US
