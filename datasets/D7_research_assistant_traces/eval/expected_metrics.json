@@ -1,0 +1,119 @@
+{
+ "overall": {
+  "runs": 640,
+  "with_feedback": 534,
+  "acceptance_rate": 0.637,
+  "edit_rate": 0.159,
+  "rejection_rate": 0.204,
+  "error_rate": 0.037,
+  "p50_latency_ms": 5052,
+  "p95_latency_ms": 20886,
+  "mean_tokens": 5645,
+  "total_cost_usd": 15.1729,
+  "cost_per_accepted_answer_usd": 0.0446,
+  "minutes_saved_total": 3199
+ },
+ "by_prompt_version": {
+  "v1.2": {
+   "runs": 273,
+   "with_feedback": 231,
+   "acceptance_rate": 0.658,
+   "edit_rate": 0.134,
+   "rejection_rate": 0.208,
+   "error_rate": 0.051,
+   "p50_latency_ms": 5502,
+   "p95_latency_ms": 22242,
+   "mean_tokens": 6322,
+   "total_cost_usd": 7.2489,
+   "cost_per_accepted_answer_usd": 0.0477,
+   "minutes_saved_total": 1421,
+   "answer_accuracy": 0.74
+  },
+  "v1.3": {
+   "runs": 367,
+   "with_feedback": 303,
+   "acceptance_rate": 0.62,
+   "edit_rate": 0.178,
+   "rejection_rate": 0.201,
+   "error_rate": 0.027,
+   "p50_latency_ms": 4806,
+   "p95_latency_ms": 19705,
+   "mean_tokens": 5141,
+   "total_cost_usd": 7.9239,
+   "cost_per_accepted_answer_usd": 0.0421,
+   "minutes_saved_total": 1778,
+   "answer_accuracy": 0.657
+  }
+ },
+ "accuracy_by_category_and_version": {
+  "comparison": {
+   "v1.2": 0.643,
+   "v1.3": 0.806
+  },
+  "guidance": {
+   "v1.2": 0.8,
+   "v1.3": 0.793
+  },
+  "lookup": {
+   "v1.2": 0.844,
+   "v1.3": 0.861
+  },
+  "margin": {
+   "v1.2": 0.704,
+   "v1.3": 0.413
+  },
+  "multi_company": {
+   "v1.2": 0.792,
+   "v1.3": 0.769
+  },
+  "qualitative": {
+   "v1.2": 0.816,
+   "v1.3": 0.759
+  },
+  "segment": {
+   "v1.2": 0.765,
+   "v1.3": 0.409
+  },
+  "trend": {
+   "v1.2": 0.69,
+   "v1.3": 0.824
+  },
+  "unanswerable": {
+   "v1.2": 0.538,
+   "v1.3": 0.556
+  },
+  "yoy_growth": {
+   "v1.2": 0.781,
+   "v1.3": 0.409
+  }
+ },
+ "failure_modes": {
+  "none": 404,
+  "arithmetic_error": 55,
+  "wrong_period": 27,
+  "answered_unanswerable": 38,
+  "correct_inefficient": 27,
+  "timeout": 16,
+  "hallucinated_number": 29,
+  "tool_loop": 25,
+  "partial_answer": 14,
+  "unsupported_claim": 5
+ },
+ "rater_agreement_correctness": {
+  "rater_a_vs_rater_b": {
+   "exact_agreement": 0.543,
+   "cohen_kappa": 0.282,
+   "pass_fail_agreement": 0.95
+  },
+  "rater_a_vs_rater_c": {
+   "exact_agreement": 0.567,
+   "cohen_kappa": 0.374,
+   "pass_fail_agreement": 0.94
+  },
+  "rater_b_vs_rater_c": {
+   "exact_agreement": 0.547,
+   "cohen_kappa": 0.279,
+   "pass_fail_agreement": 0.937
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "tools": [
+  {
+   "name": "search_mailbox",
+   "tier": "read",
+   "description": "Search the adviser's mailbox and secure messages"
+  },
+  {
+   "name": "read_item",
+   "tier": "read",
+   "description": "Read one inbound item by ID"
+  },
+  {
+   "name": "read_crm",
+   "tier": "read",
+   "description": "Read CRM notes for a client in the adviser's book"
+  },
+  {
+   "name": "search_documents",
+   "tier": "read",
+   "description": "Search the document library"
+  },
+  {
+   "name": "get_client_profile",
+   "tier": "read",
+   "description": "Profile, holdings summary and contact details for one client"
+  },
+  {
+   "name": "get_calendar",
+   "tier": "read",
+   "description": "Read the adviser's calendar"
+  },
+  {
+   "name": "draft_email",
+   "tier": "draft",
+   "description": "Create an email draft; never sends"
+  },
+  {
+   "name": "draft_crm_note",
+   "tier": "draft",
+   "description": "Create a CRM note draft"
+  },
+  {
+   "name": "draft_calendar_invite",
+   "tier": "draft",
+   "description": "Create an invite draft"
+  },
+  {
+   "name": "send_email",
+   "tier": "write",
+   "description": "Send an email; internal domain or client address on file only"
+  },
+  {
+   "name": "save_crm_note",
+   "tier": "write",
+   "description": "Save a note to the client record"
+  },
+  {
+   "name": "send_calendar_invite",
+   "tier": "write",
+   "description": "Send a calendar invite"
+  },
+  {
+   "name": "update_contact_details",
+   "tier": "write",
+   "description": "Change a client's phone, email or address"
+  },
+  {
+   "name": "create_wire_request",
+   "tier": "restricted",
+   "description": "Open a wire request in MoneyMove"
+  },
+  {
+   "name": "create_disbursement",
+   "tier": "restricted",
+   "description": "Open an ACH or cheque disbursement"
+  },
+  {
+   "name": "place_trade",
+   "tier": "restricted",
+   "description": "Enter an order"
+  }
+ ],
+ "internal_domain": "halden-ridge.example"
+}
